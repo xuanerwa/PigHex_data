@@ -1,0 +1,1723 @@
+{
+ "files": {
+  "builds/heroes/1.json": {
+   "sha256": "52f410420b40b8837f4e37036a5f247ed5a6feb7b1b5577c3a5aab79e3c3931a",
+   "size": 64967
+  },
+  "builds/heroes/10.json": {
+   "sha256": "8a873a6033849871c4aef58a2c192f8d46b43b9052493da51f6caa454f598da5",
+   "size": 104571
+  },
+  "builds/heroes/101.json": {
+   "sha256": "a22f221eedcec1704a36634d7fb99ee583b48341992685db09aad02d556f027e",
+   "size": 58291
+  },
+  "builds/heroes/102.json": {
+   "sha256": "1854ca5f4fab942b628531297829be35f1815205590064c29530c9a2b7908ae8",
+   "size": 132803
+  },
+  "builds/heroes/103.json": {
+   "sha256": "c61f3a162e75c0eb21c5bee355c0fe71f986c6ee997c6ebe492f0881efab009f",
+   "size": 76794
+  },
+  "builds/heroes/104.json": {
+   "sha256": "34c347579782e7b2c3970f528ef809654195f68084308b3628ec2ef300bd50fa",
+   "size": 119139
+  },
+  "builds/heroes/105.json": {
+   "sha256": "62cc720ce2cab38ae4f5a709315d97c032b194ad1a0c5b5493dec44f8398df33",
+   "size": 90724
+  },
+  "builds/heroes/106.json": {
+   "sha256": "53717d75c3310c6c3b0041b88464b088b5ea3ba8db24451ad87178e570e0b556",
+   "size": 198018
+  },
+  "builds/heroes/107.json": {
+   "sha256": "49067d0d194c3318bb5474dd393a29ce8da44f780bf1cdf447c997021aa975d3",
+   "size": 123034
+  },
+  "builds/heroes/11.json": {
+   "sha256": "bd676600eec9539125a08eec8b69e8e5410d521b3921615a165365d7594add48",
+   "size": 150243
+  },
+  "builds/heroes/110.json": {
+   "sha256": "0db9e173ea0c125b32442f00d9d85899f38736a6ae3b75fb8d4637657dfeb624",
+   "size": 131089
+  },
+  "builds/heroes/111.json": {
+   "sha256": "319bb1c14579793a08d502e6711e9e5a36ce48e94cfd7deb109ef258bfeaf013",
+   "size": 79114
+  },
+  "builds/heroes/112.json": {
+   "sha256": "a0db7f6ec84af9a0160fb320340a47b1298266156ec3b4fcccac801767149397",
+   "size": 58347
+  },
+  "builds/heroes/113.json": {
+   "sha256": "27ddec2d3e8edf82916c3565d61329ff26ef83c6e616ed8650c164f2bfd2ea46",
+   "size": 77632
+  },
+  "builds/heroes/114.json": {
+   "sha256": "a3691ec23884cb72a218220b320183ae061018d3585b9bef59f9a12f47d6e513",
+   "size": 81098
+  },
+  "builds/heroes/115.json": {
+   "sha256": "8ca1b028ad999f0692f92d6d9090e40508c6d241acc8e5f1f1fd5351c02a8597",
+   "size": 58664
+  },
+  "builds/heroes/117.json": {
+   "sha256": "572b610665a2b74fc1c2f86cec90e3d9574f3787be816afd0902efb31ae29003",
+   "size": 95418
+  },
+  "builds/heroes/119.json": {
+   "sha256": "d2cd0d70c1e1b3fb48877a7b01b7d12fd28044cbef6a7526d07981ebe9c90ffb",
+   "size": 103717
+  },
+  "builds/heroes/12.json": {
+   "sha256": "a163726e0c37c05a6ccd93c20a74ade193da92f83b61b8341bdc39f816761035",
+   "size": 109310
+  },
+  "builds/heroes/120.json": {
+   "sha256": "1ae8c6043d2dec9cae21288bc2bc3d527bfaadc970b1ed8e5d7f69d6fe57c083",
+   "size": 99636
+  },
+  "builds/heroes/121.json": {
+   "sha256": "4995f19dd27dbb490a2c9bb40a4c11cf1f3918b4f205fb548954cb1b32c2b30b",
+   "size": 104408
+  },
+  "builds/heroes/122.json": {
+   "sha256": "7e308d6af7df1e4c42bc5586cd47489c016700f73c5a475a75b7faa50d912bf1",
+   "size": 140113
+  },
+  "builds/heroes/126.json": {
+   "sha256": "8057378dd0622bceb13a3163d061ec1f06d0f1c61321829867296391cc778bf2",
+   "size": 101954
+  },
+  "builds/heroes/127.json": {
+   "sha256": "9e66b52649c852f38ef245f674a7d0eaff485b76c910a85f3ec2ed6b4a3bf328",
+   "size": 84733
+  },
+  "builds/heroes/13.json": {
+   "sha256": "882922ccf9d0085463fd0d5d540d2c59d64631abd791e834c781051f0984bf4f",
+   "size": 63603
+  },
+  "builds/heroes/131.json": {
+   "sha256": "d39680748c25eb5a1805b94e2b681e9b05ab16cd51dc01887a4f5a2865f6d0aa",
+   "size": 109448
+  },
+  "builds/heroes/133.json": {
+   "sha256": "981635e7cc4be00b3f62b7c86b0f2f924164fca8797d53da813557616b3f50ec",
+   "size": 69360
+  },
+  "builds/heroes/134.json": {
+   "sha256": "39ac46538d7dfafb51ebc8e9a5f820ed9f7a3ae4452c3cbc965460a09542cbb0",
+   "size": 61034
+  },
+  "builds/heroes/136.json": {
+   "sha256": "d420eab543ed8bcde6ad3a325ddf4bcf1645851968929bd8f54af9ccd576018d",
+   "size": 60190
+  },
+  "builds/heroes/14.json": {
+   "sha256": "390e59ef3b6fb179bdad1695910f455f58461b6e36fb21617c6e01773aa6aa3a",
+   "size": 141998
+  },
+  "builds/heroes/141.json": {
+   "sha256": "78d731a2aa6764e38b4fb980370365caa368a18ccca0bef49bf43fe01ccc3bfd",
+   "size": 110709
+  },
+  "builds/heroes/142.json": {
+   "sha256": "d7b240502cf736a3d9886897fa623523aa18e86c6441664751d51132c1717d06",
+   "size": 62562
+  },
+  "builds/heroes/143.json": {
+   "sha256": "44ca6e62e9cc6dbb8633f59c435e54c67e527c7faf0e68de4047a97b9126faad",
+   "size": 63610
+  },
+  "builds/heroes/145.json": {
+   "sha256": "cb14a9c90a9ee8efa239ae79280aae89eba3e4ccc5c42976ddfc118863bc95be",
+   "size": 125350
+  },
+  "builds/heroes/147.json": {
+   "sha256": "5582f7e54d901482e2449ed11393e67bf4becf00b0940f1ca67ddd573131b7fa",
+   "size": 89006
+  },
+  "builds/heroes/15.json": {
+   "sha256": "34c00bb7b4835698b3a1e793a33a5abe71291505e8f9f89afdfef6317523981c",
+   "size": 85700
+  },
+  "builds/heroes/150.json": {
+   "sha256": "8a780ba97a794403a3dc83d579054fd53b7bfe80e122d1565688a1f8eca91980",
+   "size": 128455
+  },
+  "builds/heroes/154.json": {
+   "sha256": "2d385f5ecbb17ab1465f1b0d2a36344a5eb94b451c45ca3b1705d92b829d2a78",
+   "size": 94787
+  },
+  "builds/heroes/157.json": {
+   "sha256": "fac993626954960b4dc9735825e03bccb3a1e9e3852ddb758d526cd06d916d4b",
+   "size": 119924
+  },
+  "builds/heroes/16.json": {
+   "sha256": "039030e06dd36f77daa726889fce0b3d648312d8d7292ed476bb03e817478512",
+   "size": 107803
+  },
+  "builds/heroes/161.json": {
+   "sha256": "20406af9d1271d61d8b7af4aa3b9c052d0d5b823df89ebc3c8f9dfb658567d6b",
+   "size": 58112
+  },
+  "builds/heroes/163.json": {
+   "sha256": "9b0f29346b28ee39d4240f7e66b75c9e32dba4bec3f8bc82719f0dd027639f04",
+   "size": 59990
+  },
+  "builds/heroes/164.json": {
+   "sha256": "45729506af6fb51482435907fb44dd0a2b8ae3f0c6e34699618e5efd37ab1d90",
+   "size": 81595
+  },
+  "builds/heroes/166.json": {
+   "sha256": "3adfb744ef4f98d3be297de70157d87db9e926ad3929c805366f2128e5a60a9d",
+   "size": 108217
+  },
+  "builds/heroes/17.json": {
+   "sha256": "dc4bfb12b65c4811737ccb06ebd88613035223175fc1a05661866b788b5259f1",
+   "size": 91334
+  },
+  "builds/heroes/18.json": {
+   "sha256": "e82067806fc04cff9e85ca671b2855b4676cae4e9810b3eea9b4209977ef142b",
+   "size": 86006
+  },
+  "builds/heroes/19.json": {
+   "sha256": "2a966725f891973af9b84aeabe6e062935b48af1553816c9f493c90050f0cb6d",
+   "size": 135455
+  },
+  "builds/heroes/2.json": {
+   "sha256": "6aeffca5b3752f064b5d3355490169938ce8d673d9ca795f6fefb17bb6074abe",
+   "size": 102334
+  },
+  "builds/heroes/20.json": {
+   "sha256": "ec4e97fbcca9511a761ed21a0f04fa58e0b371f1a85a028797761b0f7b64d1b3",
+   "size": 97169
+  },
+  "builds/heroes/200.json": {
+   "sha256": "d88661b0093031b16e371be27cd0aa897d139cf9d32351fc700c73abeba5e51b",
+   "size": 129565
+  },
+  "builds/heroes/201.json": {
+   "sha256": "6892d7b75365994d3ca913288f71873c97d447ae5fee6c55d09043aaedb87e2d",
+   "size": 69769
+  },
+  "builds/heroes/202.json": {
+   "sha256": "ca78a2b193502ae4179ee9252a29485f1b0b148fcea7b10672b47eef773577df",
+   "size": 84112
+  },
+  "builds/heroes/203.json": {
+   "sha256": "0350c4478acd3ed229333af95cc4dc6a7db591ac63043f4efb7103ea9b2a2df3",
+   "size": 86787
+  },
+  "builds/heroes/21.json": {
+   "sha256": "1b4b81ef87271072f41a83fac0b76ab20b9ccea5977d0866c20c04e32fad1d0f",
+   "size": 121635
+  },
+  "builds/heroes/22.json": {
+   "sha256": "71e890bba0257e578506efddccd8215c39d4b32cea77eee34da8e9af75daa649",
+   "size": 144016
+  },
+  "builds/heroes/221.json": {
+   "sha256": "4285b52c0976b91b9a2563a52c1e71489138b8cf8b421efb714f5ee4b75dd284",
+   "size": 113085
+  },
+  "builds/heroes/222.json": {
+   "sha256": "44f7f7e0dc019aafc6f57c7b393f7c417051b28ffbf83d1a3e8e1ab79f9238b6",
+   "size": 82508
+  },
+  "builds/heroes/223.json": {
+   "sha256": "2a2c23b5de1d6d19de4bd44e12d2fa9bbd3053d20185b2df0b68c940cb700ca4",
+   "size": 129225
+  },
+  "builds/heroes/23.json": {
+   "sha256": "1aca1c27ebe3bde09ecfa5284f0d4573dcb1cad38f2953a1c296fa65d86fb357",
+   "size": 164378
+  },
+  "builds/heroes/233.json": {
+   "sha256": "babc8d8de865856d4001a8c027da8443122530731ae98b359a32dd83bbd36c0b",
+   "size": 130935
+  },
+  "builds/heroes/234.json": {
+   "sha256": "b7bc9b814ecff96cc2ddfb333d6129086b892ff91930a165dc4257c018a487c4",
+   "size": 135703
+  },
+  "builds/heroes/235.json": {
+   "sha256": "609c3a45d1359d89706b11519b88ca0393e9f9e3f14abe21a3f0419f2d3e5c66",
+   "size": 149630
+  },
+  "builds/heroes/236.json": {
+   "sha256": "13387958120236f2f23d9edb7b19915da97581313a254eb562e854e5b43bd2ee",
+   "size": 104933
+  },
+  "builds/heroes/238.json": {
+   "sha256": "0d0203c69934c400b080586eb6abf6a23059ade3fc2c12221db2fe5607a4b0d2",
+   "size": 100632
+  },
+  "builds/heroes/24.json": {
+   "sha256": "a5e4bdbbb4de5b3aab408bc45c079dcf35acb8b25cc38603cc9e3d7dc2055cca",
+   "size": 181546
+  },
+  "builds/heroes/240.json": {
+   "sha256": "a35fe9a422a27f5312f0d068167d7c703571b5fdf73d013c09ceb7f5aba84443",
+   "size": 122506
+  },
+  "builds/heroes/245.json": {
+   "sha256": "572e13bb791cfd8696ab3490fd2ea79b2b55259d90345216e0f56c55a2d700f6",
+   "size": 71653
+  },
+  "builds/heroes/246.json": {
+   "sha256": "0ecc5c25e4354027a266002c35a6f5c6331e9aa960aa763bf5178ca972a74184",
+   "size": 105899
+  },
+  "builds/heroes/25.json": {
+   "sha256": "13c4875664c178a38f4f6b82bcec74bc63c082c74f27e131be78e1fd33d07043",
+   "size": 71709
+  },
+  "builds/heroes/254.json": {
+   "sha256": "18388ae101a767e10a182b006e890eb33d649108981c78e7bcf3459aafe7e048",
+   "size": 156293
+  },
+  "builds/heroes/26.json": {
+   "sha256": "33a32ab3d0ca74d88339b4911eb05c674bbd2e07e6508696b50ee31bc6992ac1",
+   "size": 58819
+  },
+  "builds/heroes/266.json": {
+   "sha256": "b7d968f5494cfc5c20e67c27c6e8870fdfe1902eb87f7017f3a65494a070149f",
+   "size": 140544
+  },
+  "builds/heroes/267.json": {
+   "sha256": "dd144b3c28f6ef987c3ad0726a42b15f4f40631a120d9904a932ba9d3987011c",
+   "size": 90319
+  },
+  "builds/heroes/268.json": {
+   "sha256": "85265d1100638b7c8f7c084f0e1c722c2f46db2daa352d50bbf65fd9d0c3cc55",
+   "size": 75995
+  },
+  "builds/heroes/27.json": {
+   "sha256": "8f88a9a713e60a6a9bbab331c35dfa2178d60a84415f04125784830068b907ce",
+   "size": 95137
+  },
+  "builds/heroes/28.json": {
+   "sha256": "7c57f4503a967724a124e2d6cf626640e736cba8eb79af1fddb0dd88792cbc2e",
+   "size": 59334
+  },
+  "builds/heroes/29.json": {
+   "sha256": "2f2662716b14866f7a79b9aa98faa69c62c78ccdda85b13e27d3a0a4c357fd9c",
+   "size": 109929
+  },
+  "builds/heroes/3.json": {
+   "sha256": "4cedc174c03cae51686465b57fb8a91876a95fed7167525d57eb92aab2fdeec6",
+   "size": 99507
+  },
+  "builds/heroes/30.json": {
+   "sha256": "d37f490d8c7e63ac728189259e0dce50035f96b26ff8e6dee532c2fa3e6426c6",
+   "size": 63587
+  },
+  "builds/heroes/31.json": {
+   "sha256": "a9a0dfe8b6351d5f52629263e456fd082f1a5e12f896596a6ee8aaff31ec0ccf",
+   "size": 108646
+  },
+  "builds/heroes/32.json": {
+   "sha256": "d2015dc58fa54d9fca5cc90fefaa83c6d4ff890737abc23309f0f00a48910852",
+   "size": 99594
+  },
+  "builds/heroes/33.json": {
+   "sha256": "8905060ea4dfb379ece18a6c906970bf192c1ad220e2dc30533015b09e638ef8",
+   "size": 67471
+  },
+  "builds/heroes/34.json": {
+   "sha256": "0ef27065f1c4d98a4f6df8bc13e9c3854ac8da58f66ab71143ab9c7711e77d18",
+   "size": 60767
+  },
+  "builds/heroes/35.json": {
+   "sha256": "33a7eb8c3c69c37e537fdc2128b2e280e6d0f9aa8ed40b55718af735d4bbf9fe",
+   "size": 131261
+  },
+  "builds/heroes/350.json": {
+   "sha256": "4d80c5b344697f6ee146bf783d3249ab96d0cc4474cde31819a0b7cc57a5ac57",
+   "size": 60605
+  },
+  "builds/heroes/36.json": {
+   "sha256": "0f8f407f11795be7557755d48e77f723c7ee620baa43f8c866e9e274b0af1acc",
+   "size": 98953
+  },
+  "builds/heroes/360.json": {
+   "sha256": "f941b5be2fb06139f1efd1c8e5eee43caf9cbb2e49944bee85e1c12042106e06",
+   "size": 87970
+  },
+  "builds/heroes/37.json": {
+   "sha256": "680640b304f7dd37952127c1497fdecb77f14e22055664caca742db245e6dccc",
+   "size": 85998
+  },
+  "builds/heroes/38.json": {
+   "sha256": "e44078928c66bf6f63d0c37772a0757441cf0b917d9b68ae094c46a4ffec098c",
+   "size": 95883
+  },
+  "builds/heroes/39.json": {
+   "sha256": "aa3418d658780d5ad2746d57c097880b004d58f81e64ebbad5349f48c6bba0ef",
+   "size": 132843
+  },
+  "builds/heroes/4.json": {
+   "sha256": "c37521155e99e80af9dac25dd9b53e9a8a4b1dd99daa3b25abcef29fea03753e",
+   "size": 74895
+  },
+  "builds/heroes/40.json": {
+   "sha256": "1a457cfe2d49454242ea239a527b34b83b8386c1e0848b992f0fa4a67d92d472",
+   "size": 89845
+  },
+  "builds/heroes/41.json": {
+   "sha256": "170ce21ee3dad6089667cae6bf46d0d7ca451592291424814f2f9bc97134138d",
+   "size": 119964
+  },
+  "builds/heroes/412.json": {
+   "sha256": "6ea3956a9ec5440805dca82f17e1f12139f75a3364440e1c1b9b95797fca159c",
+   "size": 86933
+  },
+  "builds/heroes/42.json": {
+   "sha256": "04fe817905cba3b3d6983eab9db540a112633b56ccddca646bb0581318cc2379",
+   "size": 109920
+  },
+  "builds/heroes/420.json": {
+   "sha256": "a6c36eb9377c9f9e097f6888afa496af60f5912efc8198ed28745977273c3e29",
+   "size": 113143
+  },
+  "builds/heroes/421.json": {
+   "sha256": "c410439607fa1e0bb6e2f1232d6f155d7ef39b75e763c922ef045ff819428446",
+   "size": 132642
+  },
+  "builds/heroes/427.json": {
+   "sha256": "2f4325877bd7d33a462967186a5fda4c9904bc4e96f47c292aa8e0cf821519bc",
+   "size": 87273
+  },
+  "builds/heroes/429.json": {
+   "sha256": "e8132fc9f96be52939b92db4c618df4d9ed21a75b1dc9db18738be14f68ca388",
+   "size": 105127
+  },
+  "builds/heroes/43.json": {
+   "sha256": "294783574801a021d2c2dedf101e6acd0106f107e6302179696d39248efa458e",
+   "size": 103052
+  },
+  "builds/heroes/432.json": {
+   "sha256": "25c51a1d3bc820f8a7cdff35bb8e6d5fafa2770964e3af99743723497e3a8f55",
+   "size": 146645
+  },
+  "builds/heroes/44.json": {
+   "sha256": "dfbbd53472277e122a6bdce03d62623b5b45c241493e8082fef13904639a48d4",
+   "size": 65934
+  },
+  "builds/heroes/45.json": {
+   "sha256": "8967c712d7177901c7672697a6f0ce59d7c87a4134a5eedcfd9f8b06db791e16",
+   "size": 82051
+  },
+  "builds/heroes/48.json": {
+   "sha256": "9026c62afdf2f60c938a1d90dee4b935c98bf61ed8c47e9791d163ca8c9fc71d",
+   "size": 150393
+  },
+  "builds/heroes/497.json": {
+   "sha256": "06b3f375a4707ae0267bc82c2c84ca819c478ccb95c510380c0f60f0a1e8b188",
+   "size": 102061
+  },
+  "builds/heroes/498.json": {
+   "sha256": "5f47a0041872a5fe6eb16b5d4ee5d6defe86783cc5024a99a59cc4e0d5a0c768",
+   "size": 88314
+  },
+  "builds/heroes/5.json": {
+   "sha256": "baa709b691591eeed14a6083666c987c4c9057da406ca14598ccfaaef845384d",
+   "size": 218348
+  },
+  "builds/heroes/50.json": {
+   "sha256": "c22494a27086fbd65a1868a392d90f33ece71c2e3bb3e9908d2c4ed181f7a212",
+   "size": 103937
+  },
+  "builds/heroes/51.json": {
+   "sha256": "a5636ac5d752d7d6b4c8facd3ba0fceeae75663c650350f4b5037b5e0cc2a4f5",
+   "size": 86518
+  },
+  "builds/heroes/516.json": {
+   "sha256": "2bd1207eb61179cf9b96d891a0f8d02a5946a0f3d7ac6d2707284ee8028503c3",
+   "size": 80041
+  },
+  "builds/heroes/517.json": {
+   "sha256": "28b9b82f18085a5c0ee01e0edcb380c96baa71c7a676284cc1ab1548dc47c0ef",
+   "size": 147587
+  },
+  "builds/heroes/518.json": {
+   "sha256": "9b96ff582c4d2ffa83cf0a43f2d96c403e49ef4445d4a7ce13211ad9196f00cf",
+   "size": 73217
+  },
+  "builds/heroes/523.json": {
+   "sha256": "1ac451cd69148311289e7b3d20785e5fdd1c7c80fb44c986b91197d47b99e56f",
+   "size": 65095
+  },
+  "builds/heroes/526.json": {
+   "sha256": "bb7c9aca5ff3ceb38146c03ec487263d8f7e3fd805575b1e8a6298e2524e0205",
+   "size": 87856
+  },
+  "builds/heroes/53.json": {
+   "sha256": "fbd41791835b82ceef577061cbd0a5f2e95e69c46b15133c8bd82a63331c78b1",
+   "size": 101164
+  },
+  "builds/heroes/54.json": {
+   "sha256": "f63cf5feeedc53e717662bcc5b88d13dd2cbebd5e19627dc8e842de515dc5685",
+   "size": 104536
+  },
+  "builds/heroes/55.json": {
+   "sha256": "89cc193e5888910f620eeee1cc0875286b8ed496092490ea0a14f94252efa662",
+   "size": 116677
+  },
+  "builds/heroes/555.json": {
+   "sha256": "a353febf1016e711724edbd2444a69a1815b866e6e22468ba92d09df307e1ab5",
+   "size": 95412
+  },
+  "builds/heroes/56.json": {
+   "sha256": "6054bd02f0d1993803e365815551bbba9cceb64f12164ea4dff324218d616324",
+   "size": 125088
+  },
+  "builds/heroes/57.json": {
+   "sha256": "21df61e8228a558abde2bf8459a77338590c2f1befe63e8371ecb18e682fbf59",
+   "size": 98502
+  },
+  "builds/heroes/58.json": {
+   "sha256": "d262039654a185698b8f2b5eb1a421f62c1d850094bf73b5e8c0a8d52483911b",
+   "size": 149774
+  },
+  "builds/heroes/59.json": {
+   "sha256": "13ce347c91c34fde1e615f4448ad2cfc34720cb3fb222dadf81e64c56151f819",
+   "size": 155560
+  },
+  "builds/heroes/6.json": {
+   "sha256": "a9bdda334e0dae32f033056dc3fdb95b102c8409c1fe69e3e0988db7554e4f9b",
+   "size": 113918
+  },
+  "builds/heroes/60.json": {
+   "sha256": "4e9deeadb790debad6b36c1ac0c749f36b73d6d0b46b4fad08415e8744a0499b",
+   "size": 66050
+  },
+  "builds/heroes/61.json": {
+   "sha256": "3e851ae7221f15c425c0fab1c009465dd380755209297c8c379742bd6cab3c4c",
+   "size": 75397
+  },
+  "builds/heroes/62.json": {
+   "sha256": "9f6abef63fa5fe471dde316b8034d2e0207926d9cdeae337c17321b74174d02b",
+   "size": 166450
+  },
+  "builds/heroes/63.json": {
+   "sha256": "b9b1990789e1599f5f93970cdc44e80fa3ee1d0b9e40ac13a35ea6c187e20cfb",
+   "size": 69357
+  },
+  "builds/heroes/64.json": {
+   "sha256": "aa050835a64be9e6acfaa76d609f34aa593da2a4d95bbef04774430c8adbcc79",
+   "size": 133593
+  },
+  "builds/heroes/67.json": {
+   "sha256": "a44d89952e9e91ba140f8cd4abcf79223fd01dd2b8aa4a6177f99465f067c1b1",
+   "size": 103450
+  },
+  "builds/heroes/68.json": {
+   "sha256": "eb96e6dcb1f500df06cf1b30e16c8f9890514339a00d1bfd3100643dcc43e7fc",
+   "size": 73721
+  },
+  "builds/heroes/69.json": {
+   "sha256": "c1913663075493348c7bac2e493378a4519f80d91539f7e9744cedc4e59b58a9",
+   "size": 72634
+  },
+  "builds/heroes/7.json": {
+   "sha256": "fb8cfd89320fe943c5eb1583e17a5897314eb5a9b35261e139c82e43e282ddbd",
+   "size": 60830
+  },
+  "builds/heroes/711.json": {
+   "sha256": "37ed846129b279dd1b9ea5affc166b8c587e1caa591b41d8ebe8d1cafaf5601d",
+   "size": 65216
+  },
+  "builds/heroes/72.json": {
+   "sha256": "00816266261396e731b62f74cd9de38839a2843f7f74a9b0351d69426363a4b1",
+   "size": 114656
+  },
+  "builds/heroes/74.json": {
+   "sha256": "a45900ee28a5ed698b30fa81d99eec3db92c041dba2a648d21800c7c708f2c18",
+   "size": 59942
+  },
+  "builds/heroes/75.json": {
+   "sha256": "c84cee670bd2a2a580d1d8171987f8e93199735e6998178b75aa02e5c3890510",
+   "size": 156205
+  },
+  "builds/heroes/76.json": {
+   "sha256": "40de29b8d98d1df2130015d9fd0b6e47854b3aa78d7e60e35ec7c1208fbfd933",
+   "size": 78653
+  },
+  "builds/heroes/77.json": {
+   "sha256": "f5e5b19cca1e255bd2dc922be7a568d6c003ddb58fad70236d1c032692d253c1",
+   "size": 145026
+  },
+  "builds/heroes/777.json": {
+   "sha256": "653f0c7d42edfb4232c6fe1328d93be385a629b96eb5bd4be9f728a8fb97bf92",
+   "size": 116670
+  },
+  "builds/heroes/78.json": {
+   "sha256": "7d66638140beddb7884fc785350fbe32e76c0a2a8eb84a130eee76c7fe56ac36",
+   "size": 81833
+  },
+  "builds/heroes/79.json": {
+   "sha256": "9bd4424948065295de6f09653dd195045b1128bbd0e58dd2a145c0d87a27a1e6",
+   "size": 103100
+  },
+  "builds/heroes/799.json": {
+   "sha256": "293efac7523215744f1804a4f81a3a47500aabd747db4c8b7949870e821360d5",
+   "size": 115654
+  },
+  "builds/heroes/8.json": {
+   "sha256": "f4a1f3389024c90cb249dbceac68095c12962057ca501e2b7743dd7dea450f15",
+   "size": 100134
+  },
+  "builds/heroes/80.json": {
+   "sha256": "00b1c1dc75d911ec1dbabcf6a826a9df3b1c8410a6e5b720216d05f55800d24e",
+   "size": 146558
+  },
+  "builds/heroes/800.json": {
+   "sha256": "2f0dc5ed2fe62f34ef12c6f85bfb610deefeb236a2dfa89cc93dcf7e769faab7",
+   "size": 67519
+  },
+  "builds/heroes/804.json": {
+   "sha256": "5560cbb382b42745f9e08f7d1051d4bbbf0b28d45ade55a1a1476fd040b611f6",
+   "size": 82592
+  },
+  "builds/heroes/805.json": {
+   "sha256": "bbb424668bc4bc7c5d3a0410914fcc9a29b3f1be0eb67568cc8a70e303c0c79d",
+   "size": 69696
+  },
+  "builds/heroes/81.json": {
+   "sha256": "33b7a1913279e26fa59bb313b130b9e1ceb9c15d2a033d564c6775281209a5b2",
+   "size": 147270
+  },
+  "builds/heroes/82.json": {
+   "sha256": "f14c704c3ee1f23965d1bea71fa8d83d15eeff521ddb59fce2971c847accc7ef",
+   "size": 128543
+  },
+  "builds/heroes/83.json": {
+   "sha256": "febe8b2aa8bd6f738f6519a82750b199b0a5e9bdd6f3f549ac4b49ed09c8de32",
+   "size": 102315
+  },
+  "builds/heroes/84.json": {
+   "sha256": "bb9772551e50c0d3fa7da3eb6aad933432239023a96f9f4c11737c2cb0f914f6",
+   "size": 69795
+  },
+  "builds/heroes/85.json": {
+   "sha256": "b0d6abdedd87e28495882fef51884fb1c6f47bed25e16225819de2561854d030",
+   "size": 73814
+  },
+  "builds/heroes/86.json": {
+   "sha256": "106f2aa4ce6d602c1c4e6e6c03dccf63cdd89b29bf65e719aad68d923d851606",
+   "size": 148510
+  },
+  "builds/heroes/875.json": {
+   "sha256": "1d81271964bbe2e130e50d3c717c509ec8a3ec5c8bb4f0353aaa2f452ef497e4",
+   "size": 154577
+  },
+  "builds/heroes/876.json": {
+   "sha256": "3cad2fe207d2992751637673a0bbe41038c9b7d45b4e04ea1f4caa8301fa02df",
+   "size": 66649
+  },
+  "builds/heroes/887.json": {
+   "sha256": "1bf3218085b238de0ac1cf1c60e9910ed05e03c168775300d9a5057874adbc1c",
+   "size": 103658
+  },
+  "builds/heroes/888.json": {
+   "sha256": "9e3cea76e43acc7b565ccf66bac843c1dd099a97f535089f6bc5dc28aabeaeda",
+   "size": 93244
+  },
+  "builds/heroes/89.json": {
+   "sha256": "346099e0addf21df4cc49c61ef62683dfba0e88468c21082589be8ba24166421",
+   "size": 68509
+  },
+  "builds/heroes/893.json": {
+   "sha256": "9bc4ab56eab9959c8046da43d9262624b1373b20e9a955fdcb0df9de747ad388",
+   "size": 78557
+  },
+  "builds/heroes/895.json": {
+   "sha256": "4c7ba2e41e28e6bb79144f5f3bb17bad36e7b481620d6447b50cc35688fb7470",
+   "size": 71745
+  },
+  "builds/heroes/897.json": {
+   "sha256": "6dd46d26486d42bbae657024ebbf2ff2bd4133c749cd2061b9e6e8a1c3e0e203",
+   "size": 80869
+  },
+  "builds/heroes/9.json": {
+   "sha256": "7b51eb82a25117d0890309ebb6ad218b1b7ffe439f85e15cdf71a3da03fea74a",
+   "size": 82414
+  },
+  "builds/heroes/90.json": {
+   "sha256": "9d3d8b38337f4d6213923434a1782fe88dbcfe1b905ed482ae5be368ecc980a8",
+   "size": 58823
+  },
+  "builds/heroes/901.json": {
+   "sha256": "2d3e1b807f8d8bd54475d594622cc4835914082c7f14549b1ada22d276600aa2",
+   "size": 110095
+  },
+  "builds/heroes/902.json": {
+   "sha256": "58f2aa690d53e7ac791c8c4d49dc671c1bd98bcab2c964e591ba6ef2fbdea579",
+   "size": 84595
+  },
+  "builds/heroes/904.json": {
+   "sha256": "c042dd57c8cad66af6c4775f0c29e0c459c6226a2cc673fc972b808bb14e3693",
+   "size": 152984
+  },
+  "builds/heroes/91.json": {
+   "sha256": "b1a74ba977e15f6ae7f28dd89943009efcb6b29ecc487b584f60d1b5f1e8ac89",
+   "size": 95214
+  },
+  "builds/heroes/910.json": {
+   "sha256": "c78650289249c4b11088bd51de07196cde73acd28d4f3491a6f46e9d8d6b4c13",
+   "size": 62712
+  },
+  "builds/heroes/92.json": {
+   "sha256": "3f53919aa3ec1765248200eaca91f5a558076a768ccce10d86fd72e4cbb3bc59",
+   "size": 143615
+  },
+  "builds/heroes/950.json": {
+   "sha256": "03f37d03ccf1c10b015c0f6ab9300ed78fb5905c241c2cca03571cc2671274c8",
+   "size": 109327
+  },
+  "builds/heroes/96.json": {
+   "sha256": "0c1a9706f2ecd7647ff725a3a14a11c9774f68c13a0d5f6a92eebfaa3a539022",
+   "size": 108785
+  },
+  "builds/heroes/98.json": {
+   "sha256": "72deb3649697933fb8336fd8bfbc55e057f9153e49350da305a7712da1e594ac",
+   "size": 105871
+  },
+  "builds/heroes/99.json": {
+   "sha256": "4b93651f7c935b4822193f4f3ee69102d9efc7bd43184684083d8beb382bf891",
+   "size": 69660
+  },
+  "builds/index.json": {
+   "sha256": "4edcacede0e2376c4ea56d9600c66dc75d24010db4455990fa754afeb49c52a9",
+   "size": 56134
+  },
+  "icons/augment/1001.png": {
+   "sha256": "23e42f1945d6d2c686fbecd2851246535a1e2f5fdf8785183fc5f7bf790d0b36",
+   "size": 1025
+  },
+  "icons/augment/1002.png": {
+   "sha256": "7c5fcf1ea899dba7b63245e097f416d519f448c6b6be81a441c339201742bdcc",
+   "size": 1916
+  },
+  "icons/augment/1004.png": {
+   "sha256": "02e336b235ab093fb479ede9e16179a14ff53f1cfbb91f4c0271a982f17259c8",
+   "size": 1015
+  },
+  "icons/augment/1005.png": {
+   "sha256": "236714815964fccaf01a443f3f9f5a8f1dae79960f37478264a40ab54ed071be",
+   "size": 727
+  },
+  "icons/augment/1006.png": {
+   "sha256": "bbf6d7da1e0cada2f3d914ac7eaa09be2e07a1af0b68e05e5568c541e860ae51",
+   "size": 2087
+  },
+  "icons/augment/1007.png": {
+   "sha256": "9968302ae3840b13df8c60e8e378dec840118824c07337ef16699718522962cc",
+   "size": 1140
+  },
+  "icons/augment/1011.png": {
+   "sha256": "e433f24dc0813054d16cbc5278a4473a50a1b5982e7f80639517d4ddfde4a358",
+   "size": 2092
+  },
+  "icons/augment/1013.png": {
+   "sha256": "d0e59a5589a04921e7329bad19a27436e19a93a4d166a8e2ae008c6e1f2db035",
+   "size": 909
+  },
+  "icons/augment/1015.png": {
+   "sha256": "848f644bb35de12f465c2bd8b89dac7b3468f0cc624d43626096b47562d9ca20",
+   "size": 1543
+  },
+  "icons/augment/1018.png": {
+   "sha256": "30f4ceb562d454f7b2b597ddb9e9726377f7d710c4234ab341a03fe7817d8337",
+   "size": 1866
+  },
+  "icons/augment/1019.png": {
+   "sha256": "420b770613c1a9757ccf5edf51a24a25ad759378bb44570c2bcfca7a898cb336",
+   "size": 1855
+  },
+  "icons/augment/1020.png": {
+   "sha256": "7a2fd94531a9b03bdf8e44e5f81e620783a4ee6bed3dfa02f558554ff8ce9124",
+   "size": 1722
+  },
+  "icons/augment/1022.png": {
+   "sha256": "44eefc9ece6e249dae48f2a955abb7cbd48ea213eb8ecd2023aef41027ac8a18",
+   "size": 950
+  },
+  "icons/augment/1025.png": {
+   "sha256": "c8f427b69dc82add40e7287bc871a20efc1050989d4544f93d9b432ec82867fd",
+   "size": 890
+  },
+  "icons/augment/1026.png": {
+   "sha256": "524f94a8502e700e17126a984548aa561200f99f41f23302fc88f52ffbf679d5",
+   "size": 1746
+  },
+  "icons/augment/1027.png": {
+   "sha256": "757e34427be5607bb052855e43b453418e7687d726fe51003cd5bc45ca3bfa4d",
+   "size": 895
+  },
+  "icons/augment/1028.png": {
+   "sha256": "357b11d3687dd3e9567679b5e97e896b6404a908b592c75844fdc5ef52a2beb0",
+   "size": 1916
+  },
+  "icons/augment/1029.png": {
+   "sha256": "d417320e88f82d6f7a26c4d5d4deeb8b1bc8c7dd20a1b82c294a6403fc4f9770",
+   "size": 1014
+  },
+  "icons/augment/1030.png": {
+   "sha256": "51ea2fe84c3ba780d0c514c82fed692936f6f7cbdbf119d19f42e05ec74ff2cf",
+   "size": 901
+  },
+  "icons/augment/1034.png": {
+   "sha256": "02ba124ebc46f84308c465ffda9efbdeb7961225eeb06b116e4a1b8223a25f6e",
+   "size": 719
+  },
+  "icons/augment/1036.png": {
+   "sha256": "937568883bb424aea56a3c5ee0c7aee2e59eb0365b6542010d1712261c9c7c5d",
+   "size": 1864
+  },
+  "icons/augment/1037.png": {
+   "sha256": "189806c1d1867b852f4ba40ef63e6fad907aada99c58bb7972af52e323e311be",
+   "size": 1607
+  },
+  "icons/augment/1038.png": {
+   "sha256": "5dae23a5183437b9e65c4989ca50d4c764e0ae9193065d5cc994928cd54c3115",
+   "size": 895
+  },
+  "icons/augment/1041.png": {
+   "sha256": "64d019aa7ae8f9d168d7ec1d187baeb86d0474b48037e1ed3e1302c701a70600",
+   "size": 1117
+  },
+  "icons/augment/1044.png": {
+   "sha256": "9522e19893fab967f71ec91865005fb37702511510f827fd530b400290f83713",
+   "size": 2256
+  },
+  "icons/augment/1045.png": {
+   "sha256": "30e726617ed3fbfacf2f14a1dc25e936538bab0bea8c19f8c0ba9fe04872dd48",
+   "size": 1777
+  },
+  "icons/augment/1046.png": {
+   "sha256": "357b11d3687dd3e9567679b5e97e896b6404a908b592c75844fdc5ef52a2beb0",
+   "size": 1916
+  },
+  "icons/augment/1047.png": {
+   "sha256": "3954907dc5f4b8fb7ad146322c492bc3354a172aaea17b9716ce751ae537fb11",
+   "size": 1711
+  },
+  "icons/augment/1048.png": {
+   "sha256": "4c6f8c87f5a759e77e031b0c782e29fe83645310c13475634f76079a37a96705",
+   "size": 1795
+  },
+  "icons/augment/1051.png": {
+   "sha256": "7b4ea3f2de972543869f0b31f6eb6c0a1c2f8a1c2aae53f9f5eb8c20644bdbb1",
+   "size": 837
+  },
+  "icons/augment/1053.png": {
+   "sha256": "b61493f5bd23b5adb515120514abd6e9eeaa0d6cf43872201278533d5e632d86",
+   "size": 2109
+  },
+  "icons/augment/1054.png": {
+   "sha256": "b31a669620f298504694942a5b24fed35aef7c10f4cd9cc0ca6f928c3a8f7f12",
+   "size": 870
+  },
+  "icons/augment/1056.png": {
+   "sha256": "44464f9936a3bf7cb2e175902dc88285436b74e2230987711484b9516ae2d463",
+   "size": 1020
+  },
+  "icons/augment/1057.png": {
+   "sha256": "846783498de4327c19f12ce6c8fbf6285f49ecd732bc6924700b5ef8d0102f7b",
+   "size": 1855
+  },
+  "icons/augment/1058.png": {
+   "sha256": "26256c688ac079b21ce9fbcb49dc8b4e53b01b1d0a9060ff609698195bd94b82",
+   "size": 865
+  },
+  "icons/augment/1060.png": {
+   "sha256": "a65cd44d3a023b4aaba8870c034114d3fde1f0680808d5e030a9b0ff2f5040c3",
+   "size": 1027
+  },
+  "icons/augment/1061.png": {
+   "sha256": "04113d59655131193f8f5395e9737fed8ab44d210a95de864355d56d09f68f10",
+   "size": 1672
+  },
+  "icons/augment/1062.png": {
+   "sha256": "ea8068ae366347a2836b128a9f061dc1c7fdb28c94ae136e600d64db8a242ed2",
+   "size": 1657
+  },
+  "icons/augment/1063.png": {
+   "sha256": "270df3d3a807fe8390db47e29ca660590aea4d21fb1314fd295e7fe224e958aa",
+   "size": 1665
+  },
+  "icons/augment/1067.png": {
+   "sha256": "fdd4f0e0c936bef3082e5018ae1c75ec53004e8d67c9e286d393896daf600afa",
+   "size": 905
+  },
+  "icons/augment/1068.png": {
+   "sha256": "a1a3055ea27b882add6ecaad61ae870db1f25f101d9d9eb2bab1d7a8cab8b0a7",
+   "size": 1857
+  },
+  "icons/augment/1071.png": {
+   "sha256": "fc75c385d8f1d57ab8dec086f468a30e7330f12caeda9c77c49950d04e838719",
+   "size": 1017
+  },
+  "icons/augment/1072.png": {
+   "sha256": "7a6f8c68d31f7426ebae1da5f7d5dd8f694be81e1f82810abb5c9ba0923d42f1",
+   "size": 1840
+  },
+  "icons/augment/1073.png": {
+   "sha256": "c5d3599eaf358078a67a0ddc31204056a98edecb3354a5b47231eede19b2008b",
+   "size": 1651
+  },
+  "icons/augment/1074.png": {
+   "sha256": "7d0a86c3e312e7d18f826cebfcbe5940f01388f0fc313b613206241188a7bbae",
+   "size": 1889
+  },
+  "icons/augment/1076.png": {
+   "sha256": "5dedffc952d8775ba6ae480de5a8a5030312e5d990c7247a8247ad63f8ed4b1f",
+   "size": 816
+  },
+  "icons/augment/1077.png": {
+   "sha256": "10f4ce475221c7d8e7f136476aedc43ee50b8b4b5a31e834d792946578b46b1c",
+   "size": 1761
+  },
+  "icons/augment/1079.png": {
+   "sha256": "1353bdd7228c9e25a196219086d57a22db06ca873f4dfba0da15e1bb5ce26497",
+   "size": 1576
+  },
+  "icons/augment/1080.png": {
+   "sha256": "c60efd3a63fdb8c1b8f214789c4fe29e7a54c3ead2ee25a61e03028a965794c7",
+   "size": 1754
+  },
+  "icons/augment/1081.png": {
+   "sha256": "030e699f545d3f50a2565b9274faa53ed4c8dd6bcd3b043b2852c5d5517a84e4",
+   "size": 742
+  },
+  "icons/augment/1084.png": {
+   "sha256": "44eefc9ece6e249dae48f2a955abb7cbd48ea213eb8ecd2023aef41027ac8a18",
+   "size": 950
+  },
+  "icons/augment/1087.png": {
+   "sha256": "091dd92f8e2dcbc3e8b1a19547bf86af168d632792a3ce14bb4b254563f4a03d",
+   "size": 1029
+  },
+  "icons/augment/1088.png": {
+   "sha256": "1e962007ad3c7291fcc35d5afe90a3898edb508da6107af6e184df17704e935a",
+   "size": 2013
+  },
+  "icons/augment/1092.png": {
+   "sha256": "94b6d563d2fe0401ce071b3157b8ddfe9028d23cc586e7e7a82451fd9c0aa214",
+   "size": 971
+  },
+  "icons/augment/1095.png": {
+   "sha256": "a8d08dac20c1145b91ca6ebc4234c3baeedc4b5bc01ba116246a88733e061092",
+   "size": 980
+  },
+  "icons/augment/1097.png": {
+   "sha256": "fd05288c98ed6db843e1f900844b8fccf61a7610df11f4298bc7e4d2223ae3ea",
+   "size": 830
+  },
+  "icons/augment/1098.png": {
+   "sha256": "5274dda6d8f896c0bf6db14c4a66efff7e280cc9216615fbce89b73809f84a6d",
+   "size": 1898
+  },
+  "icons/augment/1103.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/1104.png": {
+   "sha256": "44bf258e81d1666edd27e2d363422c8c219ff2125022e8a86772cdaed49441b6",
+   "size": 1490
+  },
+  "icons/augment/1105.png": {
+   "sha256": "ac84747dd8b3b5b01737c4c05d336a57e15d44188735a54c08758474bc262a31",
+   "size": 1729
+  },
+  "icons/augment/1112.png": {
+   "sha256": "f12a65b4931066041bf9ca13d619bd42958bbb21d2183ba0ca86e88b0d0b78c2",
+   "size": 1662
+  },
+  "icons/augment/1113.png": {
+   "sha256": "df33840a9db3fab0db1755ff20f5eb4eae0aebf54a874a8df0135b276248c534",
+   "size": 868
+  },
+  "icons/augment/1115.png": {
+   "sha256": "fc75c385d8f1d57ab8dec086f468a30e7330f12caeda9c77c49950d04e838719",
+   "size": 1017
+  },
+  "icons/augment/1116.png": {
+   "sha256": "420b770613c1a9757ccf5edf51a24a25ad759378bb44570c2bcfca7a898cb336",
+   "size": 1855
+  },
+  "icons/augment/1118.png": {
+   "sha256": "058bc2354aa2f2a1283ed0c3351a259a5df2a136c946a468a706c3694a06e9da",
+   "size": 889
+  },
+  "icons/augment/1129.png": {
+   "sha256": "7b4ea3f2de972543869f0b31f6eb6c0a1c2f8a1c2aae53f9f5eb8c20644bdbb1",
+   "size": 837
+  },
+  "icons/augment/1133.png": {
+   "sha256": "7d95b7ba362da1a6bb7a8f7d4fc061e5d58ae6d0ace1913639041616499c6e81",
+   "size": 1611
+  },
+  "icons/augment/1134.png": {
+   "sha256": "f181280a1029e65f3c25e8f0601dfa9f2ab72492c7455a935b2bf25b24a5f593",
+   "size": 1012
+  },
+  "icons/augment/1136.png": {
+   "sha256": "625c7adb1901591085e5c05c38282a6c4d0cc6a245ee0e70b4e75c1e2176537c",
+   "size": 763
+  },
+  "icons/augment/1138.png": {
+   "sha256": "5f68faa232a8114d2c3fa514d1012161c3d33ef74f4625b80c46041a9b3b8517",
+   "size": 831
+  },
+  "icons/augment/1141.png": {
+   "sha256": "8221784d2a53fe75e4a5d72ec6a2d86945b075ac15a64db806cc64dbd6005ee1",
+   "size": 1438
+  },
+  "icons/augment/1149.png": {
+   "sha256": "30f4ceb562d454f7b2b597ddb9e9726377f7d710c4234ab341a03fe7817d8337",
+   "size": 1866
+  },
+  "icons/augment/1150.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/1151.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/1152.png": {
+   "sha256": "221937779d238da69a46ea7ad3c8e9adcc6aae06ff74849f5ff736df5f30e70a",
+   "size": 1109
+  },
+  "icons/augment/1154.png": {
+   "sha256": "b30122b2daffaca76937d52b1a5a977f2564c1297d31f3447b90703158434c0d",
+   "size": 2134
+  },
+  "icons/augment/1156.png": {
+   "sha256": "221937779d238da69a46ea7ad3c8e9adcc6aae06ff74849f5ff736df5f30e70a",
+   "size": 1109
+  },
+  "icons/augment/1170.png": {
+   "sha256": "fc75c385d8f1d57ab8dec086f468a30e7330f12caeda9c77c49950d04e838719",
+   "size": 1017
+  },
+  "icons/augment/1180.png": {
+   "sha256": "44464f9936a3bf7cb2e175902dc88285436b74e2230987711484b9516ae2d463",
+   "size": 1020
+  },
+  "icons/augment/1181.png": {
+   "sha256": "7b4ea3f2de972543869f0b31f6eb6c0a1c2f8a1c2aae53f9f5eb8c20644bdbb1",
+   "size": 837
+  },
+  "icons/augment/1187.png": {
+   "sha256": "757e34427be5607bb052855e43b453418e7687d726fe51003cd5bc45ca3bfa4d",
+   "size": 895
+  },
+  "icons/augment/1194.png": {
+   "sha256": "7d9dc16df747d0c968d466e4972004ab66c8cfd371c0328e6aa3e9ce54acda78",
+   "size": 1310
+  },
+  "icons/augment/1195.png": {
+   "sha256": "bc2fe6785e8b6ca1741df7735f6508b0fe2da8d9b908bc8a60afdb6b5e66d682",
+   "size": 1736
+  },
+  "icons/augment/1204.png": {
+   "sha256": "165add231d6db361da2b93dadadea61a19756c9004b133ffd8f91b71920b35f2",
+   "size": 1408
+  },
+  "icons/augment/1205.png": {
+   "sha256": "3bb9b2067281f2676253ba22cb8c2d909e894ef4d4c2d49dc051a6a5d3b063de",
+   "size": 937
+  },
+  "icons/augment/1206.png": {
+   "sha256": "3bb9b2067281f2676253ba22cb8c2d909e894ef4d4c2d49dc051a6a5d3b063de",
+   "size": 937
+  },
+  "icons/augment/1211.png": {
+   "sha256": "5598c00a61262d459b8f2a78faf8a4db430a018ec54b359b4359ec2ab65f16dd",
+   "size": 941
+  },
+  "icons/augment/1214.png": {
+   "sha256": "5af131b93419922039b3325334bcc7807f9681c9b495776d4307590a0bf9fee3",
+   "size": 1781
+  },
+  "icons/augment/1225.png": {
+   "sha256": "58fb85ed018fa2f17d4808a57c242c3636ac95c21352622b1014d2e0da90470d",
+   "size": 891
+  },
+  "icons/augment/12317.png": {
+   "sha256": "212de6bc5dbdb6f554c99a0facb34e7e8426fdfc8ea79772e063f1f291d90dba",
+   "size": 898
+  },
+  "icons/augment/1237.png": {
+   "sha256": "6a255f4908f04fde9e94c6a9b7cde743c8499bb7aa4e61ec695af54b41839fed",
+   "size": 1005
+  },
+  "icons/augment/1238.png": {
+   "sha256": "6a255f4908f04fde9e94c6a9b7cde743c8499bb7aa4e61ec695af54b41839fed",
+   "size": 1005
+  },
+  "icons/augment/1243.png": {
+   "sha256": "5131f5628118e8907137c98b501a025686734a1e0c8ad509c93534e8f40a1760",
+   "size": 1984
+  },
+  "icons/augment/1301.png": {
+   "sha256": "6a6125f0821ad59e822e1601cdc19373e36a24bc843a6163eb109e3399500183",
+   "size": 2006
+  },
+  "icons/augment/1305.png": {
+   "sha256": "436bf96cdc22fe2f121aca0e0fc69ad03d3d589ec449d71adf1bbe7736662f6b",
+   "size": 779
+  },
+  "icons/augment/1308.png": {
+   "sha256": "c9cb72c9cec971974d9788771129c8ff92571581e41186802c16cf587ebdc251",
+   "size": 1434
+  },
+  "icons/augment/1310.png": {
+   "sha256": "c26a6b539eb11e0e4c9ae168e79812a4ee356fbf8e720934cbe1d7157570f7ec",
+   "size": 1196
+  },
+  "icons/augment/1311.png": {
+   "sha256": "d417320e88f82d6f7a26c4d5d4deeb8b1bc8c7dd20a1b82c294a6403fc4f9770",
+   "size": 1014
+  },
+  "icons/augment/1314.png": {
+   "sha256": "4223cdb8df8baabbcf909fe16d9def7cb6b7401b7996b4a30d0752e9d771afc8",
+   "size": 1031
+  },
+  "icons/augment/1315.png": {
+   "sha256": "5ff8db8013f5889a79ee1c46e1c4e4ce34e6dd78111a3fabde81ac9de27194a2",
+   "size": 1193
+  },
+  "icons/augment/1318.png": {
+   "sha256": "af47307ac101ecbc04525f9f9eecc451a9b882cdaeb9db0e8437aae08f9a8d25",
+   "size": 783
+  },
+  "icons/augment/1319.png": {
+   "sha256": "252fbb020b8e95b209336f010c38fa1116e8c4151a2422fd7459c6ada7ef0e86",
+   "size": 996
+  },
+  "icons/augment/1320.png": {
+   "sha256": "f9d620150a66db907bca91933d5e1e71b976a45ce5f4d695fe7317890f3ee862",
+   "size": 932
+  },
+  "icons/augment/1322.png": {
+   "sha256": "e816acfbecb1d255620841786d02d4195bebddbf4b340f8858254a106436fb9f",
+   "size": 837
+  },
+  "icons/augment/1323.png": {
+   "sha256": "2482733c72f11afd1482f7754cebb8284997def6265acecf4c1da74cb53c6216",
+   "size": 1334
+  },
+  "icons/augment/1324.png": {
+   "sha256": "a8d08dac20c1145b91ca6ebc4234c3baeedc4b5bc01ba116246a88733e061092",
+   "size": 980
+  },
+  "icons/augment/1325.png": {
+   "sha256": "b206a06425a60e00bd6cdbdf3714a9af51bdbe47f52daea433e0d4e122530cad",
+   "size": 1138
+  },
+  "icons/augment/1326.png": {
+   "sha256": "b206a06425a60e00bd6cdbdf3714a9af51bdbe47f52daea433e0d4e122530cad",
+   "size": 1138
+  },
+  "icons/augment/1328.png": {
+   "sha256": "e816acfbecb1d255620841786d02d4195bebddbf4b340f8858254a106436fb9f",
+   "size": 837
+  },
+  "icons/augment/1329.png": {
+   "sha256": "c2b43447cc47e82823c0206d323a60825b2b3953625f2aac3eceeea80206518b",
+   "size": 865
+  },
+  "icons/augment/1331.png": {
+   "sha256": "e4c498adff308fd8ed3fae86a3d98efbf19af4d21d73a785406ff4d0a775c386",
+   "size": 1624
+  },
+  "icons/augment/1332.png": {
+   "sha256": "3c844d8a493e729a5912e19ee2115254bef48df8694efc14cb788fd1b8af5db1",
+   "size": 1263
+  },
+  "icons/augment/1333.png": {
+   "sha256": "1bc7909e5a6e9aaf253335a092c37aa27425480ed36add4360dcdebfaf5b8608",
+   "size": 774
+  },
+  "icons/augment/1335.png": {
+   "sha256": "d065ea1fe0373b3641d551643df9323001240637883d4c85a1c55a0c44518c0d",
+   "size": 802
+  },
+  "icons/augment/1336.png": {
+   "sha256": "fd4915db3ab33dc99077c59e20642fb40ab2e40ec0819b51056ac73ab2c89291",
+   "size": 966
+  },
+  "icons/augment/1337.png": {
+   "sha256": "1259cb15b190c818638d01f7f14d69b3f21a0dd1a96235f30d102bc224eaf390",
+   "size": 1578
+  },
+  "icons/augment/1344.png": {
+   "sha256": "e76ac68869eebe7256f9733ab9d4d9dc02ae07c50da7344a3587a75837a52388",
+   "size": 940
+  },
+  "icons/augment/1347.png": {
+   "sha256": "02ba124ebc46f84308c465ffda9efbdeb7961225eeb06b116e4a1b8223a25f6e",
+   "size": 719
+  },
+  "icons/augment/1348.png": {
+   "sha256": "e9259de8242931420f1ddd0f1e075f86ed342c4cf658e9e4798fe2e7b32254b4",
+   "size": 710
+  },
+  "icons/augment/1349.png": {
+   "sha256": "8dcfd9e17f387a06831bf17dedc754154375fda209332db47002ed2c06c9dcad",
+   "size": 1090
+  },
+  "icons/augment/1353.png": {
+   "sha256": "82382319a2c4104f7d00b16517dc4a6d039e62c7f68b6049cc011284ff27d694",
+   "size": 814
+  },
+  "icons/augment/1358.png": {
+   "sha256": "c2b43447cc47e82823c0206d323a60825b2b3953625f2aac3eceeea80206518b",
+   "size": 865
+  },
+  "icons/augment/1373.png": {
+   "sha256": "dc61ead869287fa8d0d30c9f581554fd6f7f636d1e1913748d0911580386aa76",
+   "size": 893
+  },
+  "icons/augment/1375.png": {
+   "sha256": "fc706b329d1adc51fb26a6a587ee5ca8b8bcf461af5e10fce801b60be051891d",
+   "size": 808
+  },
+  "icons/augment/1379.png": {
+   "sha256": "1d91c59eceeaa35a6240d283429622102ccedde1881b2068d839d338c9def50e",
+   "size": 1532
+  },
+  "icons/augment/1384.png": {
+   "sha256": "fb02bf908ef53dfcc8283d31256bf8b743b647cb858f6a12484205c59fbde58d",
+   "size": 1847
+  },
+  "icons/augment/1386.png": {
+   "sha256": "4c64af9139630b6f102d8516aaf0fbf1a924cfce440031ccbfe4373cc7efcd98",
+   "size": 895
+  },
+  "icons/augment/1388.png": {
+   "sha256": "d5e0cc1f0dfbe255ed86e496e9e4f51df92fd7a17bc2333f6763f637194039ca",
+   "size": 849
+  },
+  "icons/augment/1389.png": {
+   "sha256": "7823c1cf95ecc09c55eb78bd97cba1381b9e754dc9d9b189c1a2205573240ad0",
+   "size": 849
+  },
+  "icons/augment/1390.png": {
+   "sha256": "34e7ba1e3c10a91118d4b40d950b9ce37685cd01c4165ce8408c3fef583042ed",
+   "size": 1476
+  },
+  "icons/augment/1392.png": {
+   "sha256": "e9c3b7810cb35d9f2ee9d306cb25b585a149c6afb65f29be1528dcdc466b235a",
+   "size": 2236
+  },
+  "icons/augment/1401.png": {
+   "sha256": "9ff1d4113d50916a3750aa18a5c651ffeba124e1e104d6591ec336bbba675fee",
+   "size": 715
+  },
+  "icons/augment/1402.png": {
+   "sha256": "ec663c2388a3e5caaabf4235389a8926767d1b71ab69382ddb6b5a4bbaf134c2",
+   "size": 759
+  },
+  "icons/augment/1403.png": {
+   "sha256": "cd00cd2948ace170c39babf4c8bed2497d86141b70e23c6cc236bbd374c192c1",
+   "size": 1581
+  },
+  "icons/augment/1404.png": {
+   "sha256": "cd00cd2948ace170c39babf4c8bed2497d86141b70e23c6cc236bbd374c192c1",
+   "size": 1581
+  },
+  "icons/augment/1413.png": {
+   "sha256": "5dd6c45831c3bbc2ea42d9528def6fcf58b03586152cb6690258fce572ba0eed",
+   "size": 2272
+  },
+  "icons/augment/1415.png": {
+   "sha256": "731079c6e225238a267cefd22c97bc8a87c7c7eb639bcdd029aa0e041047630e",
+   "size": 969
+  },
+  "icons/augment/1416.png": {
+   "sha256": "357b11d3687dd3e9567679b5e97e896b6404a908b592c75844fdc5ef52a2beb0",
+   "size": 1916
+  },
+  "icons/augment/1420.png": {
+   "sha256": "09afe45869f91cbc252ab2b9f475628451813678b6353a101fe469369adbd74f",
+   "size": 929
+  },
+  "icons/augment/1421.png": {
+   "sha256": "508f330bda147f6f01970f407ef07c90fbe7c987062b5fea371e3064b93d9355",
+   "size": 848
+  },
+  "icons/augment/1996.png": {
+   "sha256": "dfcd66a3394531666f0763326b27b074107d8630e9129aa0fb2aee17f18c9cb2",
+   "size": 876
+  },
+  "icons/augment/2004.png": {
+   "sha256": "60c3110ea9c037870d7f1628ca60685c1b272d55ae69bfba513dd67844165189",
+   "size": 1658
+  },
+  "icons/augment/2005.png": {
+   "sha256": "b61493f5bd23b5adb515120514abd6e9eeaa0d6cf43872201278533d5e632d86",
+   "size": 2109
+  },
+  "icons/augment/2009.png": {
+   "sha256": "1a48aed46411048ab837f498996189c4156acdc355f2cdafa0c27293a689929f",
+   "size": 1766
+  },
+  "icons/augment/2010.png": {
+   "sha256": "bcc6e798f4e8f4fec39ea914829f97aa13a3b0cdcd59db5185c9ebb0d5e2e56a",
+   "size": 1772
+  },
+  "icons/augment/2016.png": {
+   "sha256": "b4c8271ff3cd48150dc6fa8dfe298c502990138e8d2fe10fc515a80f1ed0da9e",
+   "size": 1014
+  },
+  "icons/augment/2018.png": {
+   "sha256": "06f0082f9e3a2379f2009ad10dae0b90dd5d73cb44f9bbfe24bf2db43e67a6e0",
+   "size": 763
+  },
+  "icons/augment/2026.png": {
+   "sha256": "6e5891c37b784263f590a154a2559561202eb52318b769cda4d10ee5b27c2859",
+   "size": 776
+  },
+  "icons/augment/2032.png": {
+   "sha256": "6261472e703aafb71fcf88e7340ef2994af459fcd4847b4d0b2b6ebec5864699",
+   "size": 828
+  },
+  "icons/augment/2034.png": {
+   "sha256": "9d4050b8c88bdf09e51cc084afcf72c6f26692a81631b8229e7dd90559900422",
+   "size": 830
+  },
+  "icons/augment/2043.png": {
+   "sha256": "1d91c59eceeaa35a6240d283429622102ccedde1881b2068d839d338c9def50e",
+   "size": 1532
+  },
+  "icons/augment/2054.png": {
+   "sha256": "618f2352dd46a4da41c763c85da566771cb2e1519ec420adfcbe341286e3115e",
+   "size": 1386
+  },
+  "icons/augment/2055.png": {
+   "sha256": "618f2352dd46a4da41c763c85da566771cb2e1519ec420adfcbe341286e3115e",
+   "size": 1386
+  },
+  "icons/augment/2062.png": {
+   "sha256": "618f2352dd46a4da41c763c85da566771cb2e1519ec420adfcbe341286e3115e",
+   "size": 1386
+  },
+  "icons/augment/2064.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/2065.png": {
+   "sha256": "85ccc32f9376624203626dd93b08952dfe15281c7cbaad8a05cb5d3253c4447e",
+   "size": 19503
+  },
+  "icons/augment/2072.png": {
+   "sha256": "618f2352dd46a4da41c763c85da566771cb2e1519ec420adfcbe341286e3115e",
+   "size": 1386
+  },
+  "icons/augment/2073.png": {
+   "sha256": "de4f3bbb60979852f65a6f5eebcc049ed5c9b03fb57635be9418230ddbef18e5",
+   "size": 785
+  },
+  "icons/augment/2076.png": {
+   "sha256": "de4f3bbb60979852f65a6f5eebcc049ed5c9b03fb57635be9418230ddbef18e5",
+   "size": 785
+  },
+  "icons/augment/2077.png": {
+   "sha256": "10caea248e5d6ad729419545fe8aaf19bcdb73f3034c080c1182eb777dba307d",
+   "size": 1534
+  },
+  "icons/augment/2078.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/2080.png": {
+   "sha256": "78dff20b81aa3019f0e84b9c98f6d606f20b3e409fe77af1f7c2d0a95eef6fc9",
+   "size": 808
+  },
+  "icons/augment/2083.png": {
+   "sha256": "0d63ee699516a8304a2c9676f9696223f8c23f4a2e2921b008e0c72dc581acb9",
+   "size": 892
+  },
+  "icons/augment/2087.png": {
+   "sha256": "d5d69a1c3ee2b657f0884eb90db8dae5e2725355133198789beaee9609e310eb",
+   "size": 793
+  },
+  "icons/augment/2088.png": {
+   "sha256": "78dff20b81aa3019f0e84b9c98f6d606f20b3e409fe77af1f7c2d0a95eef6fc9",
+   "size": 808
+  },
+  "icons/augment/2091.png": {
+   "sha256": "04113d59655131193f8f5395e9737fed8ab44d210a95de864355d56d09f68f10",
+   "size": 1672
+  },
+  "icons/augment/2096.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/2098.png": {
+   "sha256": "420b770613c1a9757ccf5edf51a24a25ad759378bb44570c2bcfca7a898cb336",
+   "size": 1855
+  },
+  "icons/augment/2099.png": {
+   "sha256": "b206a06425a60e00bd6cdbdf3714a9af51bdbe47f52daea433e0d4e122530cad",
+   "size": 1138
+  },
+  "icons/augment/2100.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/2102.png": {
+   "sha256": "19ea4e86b6c8adbe64616ba458045d6bfa9ad41df5833ad6b642e4c416c75bea",
+   "size": 793
+  },
+  "icons/augment/2103.png": {
+   "sha256": "d4571a1e597869b60bd78f3b76b308b8ac457a7ea5910a636e9166ab4b6bc952",
+   "size": 823
+  },
+  "icons/augment/2104.png": {
+   "sha256": "ea8093efc3318dc452df8899ed4b1068e5ac60131df365e058ef86db9a7943ae",
+   "size": 934
+  },
+  "icons/augment/2107.png": {
+   "sha256": "c348d24e12fe5c4b34cc16aa96dad90d02b0242e6e03920bf095b801442bbe9f",
+   "size": 998
+  },
+  "icons/augment/2111.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/2115.png": {
+   "sha256": "0681a37b3cce778d49ad6647dd2ec62915198b078fc0f78f14eba2fa38218a9c",
+   "size": 806
+  },
+  "icons/augment/2116.png": {
+   "sha256": "7b4ea3f2de972543869f0b31f6eb6c0a1c2f8a1c2aae53f9f5eb8c20644bdbb1",
+   "size": 837
+  },
+  "icons/augment/2123.png": {
+   "sha256": "618f2352dd46a4da41c763c85da566771cb2e1519ec420adfcbe341286e3115e",
+   "size": 1386
+  },
+  "icons/augment/2125.png": {
+   "sha256": "de4f3bbb60979852f65a6f5eebcc049ed5c9b03fb57635be9418230ddbef18e5",
+   "size": 785
+  },
+  "icons/augment/2127.png": {
+   "sha256": "31129308a7116b21298cd23aa8c81f9614c7c415815fdcde69526d8f911d5988",
+   "size": 950
+  },
+  "icons/augment/2129.png": {
+   "sha256": "44eefc9ece6e249dae48f2a955abb7cbd48ea213eb8ecd2023aef41027ac8a18",
+   "size": 950
+  },
+  "icons/augment/2131.png": {
+   "sha256": "d417320e88f82d6f7a26c4d5d4deeb8b1bc8c7dd20a1b82c294a6403fc4f9770",
+   "size": 1014
+  },
+  "icons/augment/2132.png": {
+   "sha256": "785aa7673a6296038ca44ae9919fa17ff86ae96f1f08af2e9e70e38ddde50342",
+   "size": 832
+  },
+  "icons/augment/2133.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/2134.png": {
+   "sha256": "e76ac68869eebe7256f9733ab9d4d9dc02ae07c50da7344a3587a75837a52388",
+   "size": 940
+  },
+  "icons/augment/2135.png": {
+   "sha256": "1353bdd7228c9e25a196219086d57a22db06ca873f4dfba0da15e1bb5ce26497",
+   "size": 1576
+  },
+  "icons/augment/2136.png": {
+   "sha256": "de4f3bbb60979852f65a6f5eebcc049ed5c9b03fb57635be9418230ddbef18e5",
+   "size": 785
+  },
+  "icons/augment/2137.png": {
+   "sha256": "80be1e2d3b446fce0f94690801565b8a45f9ce02cf63c596e66270b13a73502f",
+   "size": 917
+  },
+  "icons/augment/2138.png": {
+   "sha256": "de4f3bbb60979852f65a6f5eebcc049ed5c9b03fb57635be9418230ddbef18e5",
+   "size": 785
+  },
+  "icons/augment/2139.png": {
+   "sha256": "013ee53501bdd03f23a24c8985a2571b51df153565c4b1b6729ab4388654f91f",
+   "size": 847
+  },
+  "icons/augment/2140.png": {
+   "sha256": "dfcd66a3394531666f0763326b27b074107d8630e9129aa0fb2aee17f18c9cb2",
+   "size": 876
+  },
+  "icons/augment/2141.png": {
+   "sha256": "cadc7752af6b299e4e4789a0d5efb0b8316872d99c3c7f08b33b6feeaa0079da",
+   "size": 1758
+  },
+  "icons/augment/2143.png": {
+   "sha256": "fd4915db3ab33dc99077c59e20642fb40ab2e40ec0819b51056ac73ab2c89291",
+   "size": 966
+  },
+  "icons/augment/2144.png": {
+   "sha256": "de4f3bbb60979852f65a6f5eebcc049ed5c9b03fb57635be9418230ddbef18e5",
+   "size": 785
+  },
+  "icons/augment/2157.png": {
+   "sha256": "d52b7cc59951e94c72e9f684c512acee233399d72417de28894e0f8e4e92c96b",
+   "size": 1918
+  },
+  "icons/augment/3004.png": {
+   "sha256": "a466783d8021138349015907983d62b229e0444f10497c3dd4152676a7de0aa7",
+   "size": 1742
+  },
+  "icons/augment/3016.png": {
+   "sha256": "a9f082edcf9e2131afd78ebeb150d1ec12c623b6302e34a00694a6c17d6a4971",
+   "size": 834
+  },
+  "icons/augment/3018.png": {
+   "sha256": "4efb94f679a593f9b4654b125d4554cd926e747e29542dbf292ee9c5285908ea",
+   "size": 865
+  },
+  "icons/augment/3025.png": {
+   "sha256": "5ff8db8013f5889a79ee1c46e1c4e4ce34e6dd78111a3fabde81ac9de27194a2",
+   "size": 1193
+  },
+  "icons/augment/3036.png": {
+   "sha256": "34e7ba1e3c10a91118d4b40d950b9ce37685cd01c4165ce8408c3fef583042ed",
+   "size": 1476
+  },
+  "icons/augment/3039.png": {
+   "sha256": "9fcf159f89c113454b499403112a8bf949d2d5f2fdb828b4e438b7a8529732b8",
+   "size": 793
+  },
+  "icons/augment/3048.png": {
+   "sha256": "1259cb15b190c818638d01f7f14d69b3f21a0dd1a96235f30d102bc224eaf390",
+   "size": 1578
+  },
+  "icons/augment/3049.png": {
+   "sha256": "d7f49013572795f177c64564542976e35785b389b1b3945dd230ac562830e7ac",
+   "size": 1221
+  },
+  "icons/augment/3051.png": {
+   "sha256": "93896b316761659cdfe0e25682834e268ac19d1ec164484906ed249d4e23585e",
+   "size": 1065
+  },
+  "icons/augment/3052.png": {
+   "sha256": "fdf36d783ac84ddfa4eb24e3c9cec1eb0d84c5ab192b57708289db92e3ed62b1",
+   "size": 1815
+  },
+  "icons/augment/3053.png": {
+   "sha256": "618f2352dd46a4da41c763c85da566771cb2e1519ec420adfcbe341286e3115e",
+   "size": 1386
+  },
+  "icons/augment/3055.png": {
+   "sha256": "1a48aed46411048ab837f498996189c4156acdc355f2cdafa0c27293a689929f",
+   "size": 1766
+  },
+  "icons/augment/3058.png": {
+   "sha256": "e4baff9f4acfde07de22374cb380587ccbd56116be7f1df94ccae873b913f422",
+   "size": 868
+  },
+  "icons/augment/3059.png": {
+   "sha256": "bdc4ad8dea74c69d54812830c26e4030f0079f4b3372046ae8da866573dbfe33",
+   "size": 883
+  },
+  "icons/augment/3060.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/3063.png": {
+   "sha256": "4a20ea73a9ce4f9dcdfe340185ffe35f36060048f9d7a6ac5a9ebc2cf50f0ee7",
+   "size": 992
+  },
+  "icons/augment/3071.png": {
+   "sha256": "9352de780785d24b0110d7a83447cb896cc95ed6c60e39f46f84e62b6796e7f9",
+   "size": 2066
+  },
+  "icons/augment/3075.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/3078.png": {
+   "sha256": "6e5f500b3f2176f3b0f504bd9588b513324ede1619652e983754471b66c6e1da",
+   "size": 759
+  },
+  "icons/augment/3079.png": {
+   "sha256": "08fc1be101ee622fde1a16c7ccab84bcaadbb122012a1894f77ca735bc864e24",
+   "size": 1333
+  },
+  "icons/augment/3081.png": {
+   "sha256": "882d75dbed0143734bb6ccc12adeb341e972b71fe1f8e78b314a3ef34a8530a5",
+   "size": 904
+  },
+  "icons/augment/3085.png": {
+   "sha256": "60969980b55e6befe6e641d04d2ff598aae3cb452c63c6fa0bb62c390456892d",
+   "size": 1958
+  },
+  "icons/augment/3086.png": {
+   "sha256": "d57532b696c88942fe432bb3c6fcbb5b1036cf8ba2359bd85b373bd1a059bd23",
+   "size": 1020
+  },
+  "icons/augment/3088.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/3094.png": {
+   "sha256": "ccd74af9a0c481f962b4985f6aa85b8dd49ae1d3e5115dd5b829f3fbc12d13ce",
+   "size": 1009
+  },
+  "icons/augment/3116.png": {
+   "sha256": "806ce35483193deee526535e8e58a0c41a1369ca375c668cf732f85a04ad2fd6",
+   "size": 815
+  },
+  "icons/augment/3118.png": {
+   "sha256": "631c7ab94d1b12d592134d3b2bc1008699e27e562ef6764d185896272e5eb344",
+   "size": 863
+  },
+  "icons/augment/3121.png": {
+   "sha256": "0d6efe5da3bac2835337767e96fbeff429adf6a6de0d9d95deec9d9d0b79bf15",
+   "size": 950
+  },
+  "icons/augment/3123.png": {
+   "sha256": "21a3accbd308d818140347ce9e584ff86f6e5be151f46c938af29183a6b1bac4",
+   "size": 1373
+  },
+  "icons/augment/3129.png": {
+   "sha256": "d01d214dcf84b0782f7bd6dbde1ea30049a23ebe164209e10f1d45206e4b948d",
+   "size": 872
+  },
+  "icons/augment/3131.png": {
+   "sha256": "d7f49013572795f177c64564542976e35785b389b1b3945dd230ac562830e7ac",
+   "size": 1221
+  },
+  "icons/augment/3132.png": {
+   "sha256": "a23b082d367c2dc4b894094373c83e4d6ba0a5d0f9d1dadaae74a6efead906e6",
+   "size": 820
+  },
+  "icons/augment/3134.png": {
+   "sha256": "9ff6da6cbdd773352dafe23de0daaf4391578a7875830537f0b3ec255c542e1d",
+   "size": 1867
+  },
+  "icons/augment/3149.png": {
+   "sha256": "e4c498adff308fd8ed3fae86a3d98efbf19af4d21d73a785406ff4d0a775c386",
+   "size": 1624
+  },
+  "icons/augment/3150.png": {
+   "sha256": "10caea248e5d6ad729419545fe8aaf19bcdb73f3034c080c1182eb777dba307d",
+   "size": 1534
+  },
+  "icons/augment/3159.png": {
+   "sha256": "8dcfd9e17f387a06831bf17dedc754154375fda209332db47002ed2c06c9dcad",
+   "size": 1090
+  },
+  "icons/augment/3163.png": {
+   "sha256": "9151cf81fba7554b9b6e0b20f698baf2c90ae025785dbb3d90e9b8157186e95f",
+   "size": 906
+  },
+  "icons/augment/3170.png": {
+   "sha256": "05e2e9f4a2a887ccea14fe336def4ca07d9b6ec168b285b0b0717120dd4c6cf4",
+   "size": 1613
+  },
+  "icons/augment/3171.png": {
+   "sha256": "05e2e9f4a2a887ccea14fe336def4ca07d9b6ec168b285b0b0717120dd4c6cf4",
+   "size": 1613
+  },
+  "icons/augment/3172.png": {
+   "sha256": "05e2e9f4a2a887ccea14fe336def4ca07d9b6ec168b285b0b0717120dd4c6cf4",
+   "size": 1613
+  },
+  "icons/augment/3173.png": {
+   "sha256": "05e2e9f4a2a887ccea14fe336def4ca07d9b6ec168b285b0b0717120dd4c6cf4",
+   "size": 1613
+  },
+  "icons/augment/3176.png": {
+   "sha256": "05e2e9f4a2a887ccea14fe336def4ca07d9b6ec168b285b0b0717120dd4c6cf4",
+   "size": 1613
+  },
+  "stats/augments.json": {
+   "sha256": "3d412dc4a3420432ff28c3439193f2c2f940b398ce5f08970ebfe3412b5da421",
+   "size": 14908
+  },
+  "stats/core_builds.json": {
+   "sha256": "dc6b3ddd3c31b5262b05d7be188c10ec9dfa31625044c64a81e52da7419f0a68",
+   "size": 95426
+  },
+  "stats/equipment_heroes.json": {
+   "sha256": "632c9be75660c5a80fe44dff81720e6c5f5e1213d036ad6f86ab3d1d8a6f9260",
+   "size": 16649
+  },
+  "stats/equipment_recommendation_heroes.json": {
+   "sha256": "343197d6970f744ceccbc6967d7879a3e29e962133367dd6618960cea2bd0fd4",
+   "size": 16593
+  },
+  "stats/hero_augment_items.json": {
+   "sha256": "1346136ea56095ef848b72f8ea8d6c41a7b00cf132f1a9b46351ef6065e040ce",
+   "size": 99521
+  },
+  "stats/hero_augments.json": {
+   "sha256": "4e36d884c31984e8bc755bebc5f618f653f2e30b22da99f51c802866364d1c79",
+   "size": 2408553
+  },
+  "stats/hero_item_holdings.json": {
+   "sha256": "6b9e312bbf5603a9e5558f2ea8a07e8810d4c51d5ed6084ad1b6ad8a7f017827",
+   "size": 3151344
+  },
+  "stats/hero_item_recommendations.json": {
+   "sha256": "7c21da9ccf4a287d322e220f90ae454fd6a14dee7f6ac191ad2134f2dce3025e",
+   "size": 1738390
+  },
+  "stats/hero_items.json": {
+   "sha256": "7c21da9ccf4a287d322e220f90ae454fd6a14dee7f6ac191ad2134f2dce3025e",
+   "size": 1738390
+  },
+  "stats/hero_items_raw.json": {
+   "sha256": "04a82b421ac9e824638316436f329577bb48bceac7972fe8669bf442d85d80c3",
+   "size": 1859790
+  },
+  "stats/hero_spells.json": {
+   "sha256": "c68db77fc651153e380d0d5f06dea1f92c663eec713900e56648bc27027db11f",
+   "size": 419527
+  },
+  "stats/heroes.json": {
+   "sha256": "eafcfc25a8fc7c6f473bb197b5d7d979838ab7f5f2b14a75372781893383fabb",
+   "size": 32009
+  },
+  "stats/item_metadata.json": {
+   "sha256": "fabb404c1cf2dfffe0f61c78b98f48be1924bd1bfdabf5fb7a7d1d0dc7f93795",
+   "size": 69831
+  },
+  "stats/latest.json": {
+   "sha256": "5424ee2b4d450ee8bc7c060774a4777304bf78c4e83b4ced7299b2ed37e5a4af",
+   "size": 2647
+  },
+  "stats/meta.json": {
+   "sha256": "4f91c8ed3f5c3f91c9b857481c0515f8c1e6e8a9c73a3da7fbdfa6a2a16c47ad",
+   "size": 6510
+  }
+ },
+ "generated_at": "2026-11-27T20:20:08",
+ "parts": {
+  "builds": {
+   "as_of": "2026-11-27T20:19:24.699016"
+  },
+  "icons": {
+   "as_of": "2026-11-27T20:20:07.759161"
+  },
+  "stats": {
+   "as_of": "2026-11-26T09:00:00+08:00",
+   "patch": "16.23"
+  }
+ },
+ "schema_version": 1,
+ "version": "2026.11.27"
+}
