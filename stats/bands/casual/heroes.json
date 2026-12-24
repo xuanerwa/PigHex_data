@@ -1,0 +1,1732 @@
+{
+ "1": {
+  "games": 648128,
+  "low_sample": false,
+  "name": "安妮",
+  "pick_rate": 0.002163,
+  "rank": 81,
+  "title": "黑暗之女",
+  "win_rate": 0.497007,
+  "wins": 322124
+ },
+ "10": {
+  "games": 2142842,
+  "low_sample": false,
+  "name": "凯尔",
+  "pick_rate": 0.007153,
+  "rank": 3,
+  "title": "正义天使",
+  "win_rate": 0.561358,
+  "wins": 1202902
+ },
+ "101": {
+  "games": 2041565,
+  "low_sample": false,
+  "name": "泽拉斯",
+  "pick_rate": 0.006815,
+  "rank": 80,
+  "title": "远古巫灵",
+  "win_rate": 0.497344,
+  "wins": 1015360
+ },
+ "102": {
+  "games": 1182167,
+  "low_sample": false,
+  "name": "希瓦娜",
+  "pick_rate": 0.003946,
+  "rank": 15,
+  "title": "龙血武姬",
+  "win_rate": 0.538272,
+  "wins": 636327
+ },
+ "103": {
+  "games": 1877623,
+  "low_sample": false,
+  "name": "阿狸",
+  "pick_rate": 0.006267,
+  "rank": 37,
+  "title": "九尾妖狐",
+  "win_rate": 0.518567,
+  "wins": 973673
+ },
+ "104": {
+  "games": 3439080,
+  "low_sample": false,
+  "name": "格雷福斯",
+  "pick_rate": 0.01148,
+  "rank": 44,
+  "title": "法外狂徒",
+  "win_rate": 0.515376,
+  "wins": 1772418
+ },
+ "105": {
+  "games": 2340724,
+  "low_sample": false,
+  "name": "菲兹",
+  "pick_rate": 0.007813,
+  "rank": 86,
+  "title": "潮汐海灵",
+  "win_rate": 0.494124,
+  "wins": 1156609
+ },
+ "106": {
+  "games": 2294349,
+  "low_sample": false,
+  "name": "沃利贝尔",
+  "pick_rate": 0.007658,
+  "rank": 29,
+  "title": "不灭狂雷",
+  "win_rate": 0.526175,
+  "wins": 1207230
+ },
+ "107": {
+  "games": 1610392,
+  "low_sample": false,
+  "name": "雷恩加尔",
+  "pick_rate": 0.005375,
+  "rank": 82,
+  "title": "傲之追猎者",
+  "win_rate": 0.496944,
+  "wins": 800275
+ },
+ "11": {
+  "games": 3484320,
+  "low_sample": false,
+  "name": "易",
+  "pick_rate": 0.011631,
+  "rank": 14,
+  "title": "无极剑圣",
+  "win_rate": 0.538909,
+  "wins": 1877730
+ },
+ "110": {
+  "games": 3231372,
+  "low_sample": false,
+  "name": "韦鲁斯",
+  "pick_rate": 0.010786,
+  "rank": 125,
+  "title": "惩戒之箭",
+  "win_rate": 0.474519,
+  "wins": 1533349
+ },
+ "111": {
+  "games": 1989690,
+  "low_sample": false,
+  "name": "诺提勒斯",
+  "pick_rate": 0.006642,
+  "rank": 70,
+  "title": "深海泰坦",
+  "win_rate": 0.501033,
+  "wins": 996901
+ },
+ "112": {
+  "games": 1235573,
+  "low_sample": false,
+  "name": "维克托",
+  "pick_rate": 0.004124,
+  "rank": 33,
+  "title": "奥术先驱",
+  "win_rate": 0.520173,
+  "wins": 642712
+ },
+ "113": {
+  "games": 1098138,
+  "low_sample": false,
+  "name": "瑟庄妮",
+  "pick_rate": 0.003666,
+  "rank": 95,
+  "title": "北地之怒",
+  "win_rate": 0.489907,
+  "wins": 537986
+ },
+ "114": {
+  "games": 1850790,
+  "low_sample": false,
+  "name": "菲奥娜",
+  "pick_rate": 0.006178,
+  "rank": 5,
+  "title": "无双剑姬",
+  "win_rate": 0.557437,
+  "wins": 1031699
+ },
+ "115": {
+  "games": 2281547,
+  "low_sample": false,
+  "name": "吉格斯",
+  "pick_rate": 0.007616,
+  "rank": 73,
+  "title": "爆破鬼才",
+  "win_rate": 0.499122,
+  "wins": 1138770
+ },
+ "117": {
+  "games": 385577,
+  "low_sample": false,
+  "name": "璐璐",
+  "pick_rate": 0.001287,
+  "rank": 133,
+  "title": "仙灵女巫",
+  "win_rate": 0.472552,
+  "wins": 182205
+ },
+ "119": {
+  "games": 3277330,
+  "low_sample": false,
+  "name": "德莱文",
+  "pick_rate": 0.01094,
+  "rank": 49,
+  "title": "荣耀行刑官",
+  "win_rate": 0.509866,
+  "wins": 1671000
+ },
+ "12": {
+  "games": 1665313,
+  "low_sample": false,
+  "name": "阿利斯塔",
+  "pick_rate": 0.005559,
+  "rank": 40,
+  "title": "牛头酋长",
+  "win_rate": 0.516377,
+  "wins": 859929
+ },
+ "120": {
+  "games": 2577284,
+  "low_sample": false,
+  "name": "赫卡里姆",
+  "pick_rate": 0.008603,
+  "rank": 118,
+  "title": "战争之影",
+  "win_rate": 0.479239,
+  "wins": 1235134
+ },
+ "121": {
+  "games": 1564814,
+  "low_sample": false,
+  "name": "卡兹克",
+  "pick_rate": 0.005223,
+  "rank": 135,
+  "title": "虚空掠夺者",
+  "win_rate": 0.471346,
+  "wins": 737569
+ },
+ "122": {
+  "games": 2550323,
+  "low_sample": false,
+  "name": "德莱厄斯",
+  "pick_rate": 0.008513,
+  "rank": 66,
+  "title": "诺克萨斯之手",
+  "win_rate": 0.502239,
+  "wins": 1280871
+ },
+ "126": {
+  "games": 2620711,
+  "low_sample": false,
+  "name": "杰斯",
+  "pick_rate": 0.008748,
+  "rank": 138,
+  "title": "未来守护者",
+  "win_rate": 0.47037,
+  "wins": 1232705
+ },
+ "127": {
+  "games": 918013,
+  "low_sample": false,
+  "name": "丽桑卓",
+  "pick_rate": 0.003064,
+  "rank": 141,
+  "title": "冰霜女巫",
+  "win_rate": 0.468118,
+  "wins": 429738
+ },
+ "13": {
+  "games": 2961897,
+  "low_sample": false,
+  "name": "瑞兹",
+  "pick_rate": 0.009887,
+  "rank": 13,
+  "title": "符文法师",
+  "win_rate": 0.539011,
+  "wins": 1596495
+ },
+ "131": {
+  "games": 953800,
+  "low_sample": false,
+  "name": "黛安娜",
+  "pick_rate": 0.003184,
+  "rank": 120,
+  "title": "皎月女神",
+  "win_rate": 0.478577,
+  "wins": 456467
+ },
+ "133": {
+  "games": 986262,
+  "low_sample": false,
+  "name": "奎因",
+  "pick_rate": 0.003292,
+  "rank": 140,
+  "title": "德玛西亚之翼",
+  "win_rate": 0.468776,
+  "wins": 462336
+ },
+ "134": {
+  "games": 1113560,
+  "low_sample": false,
+  "name": "辛德拉",
+  "pick_rate": 0.003717,
+  "rank": 85,
+  "title": "暗黑元首",
+  "win_rate": 0.496361,
+  "wins": 552728
+ },
+ "136": {
+  "games": 3055495,
+  "low_sample": false,
+  "name": "奥瑞利安索尔",
+  "pick_rate": 0.010199,
+  "rank": 27,
+  "title": "铸星龙王",
+  "win_rate": 0.526463,
+  "wins": 1608604
+ },
+ "14": {
+  "games": 1568867,
+  "low_sample": false,
+  "name": "赛恩",
+  "pick_rate": 0.005237,
+  "rank": 48,
+  "title": "亡灵战神",
+  "win_rate": 0.510113,
+  "wins": 800299
+ },
+ "141": {
+  "games": 1936562,
+  "low_sample": false,
+  "name": "凯隐",
+  "pick_rate": 0.006464,
+  "rank": 20,
+  "title": "影流之镰",
+  "win_rate": 0.533372,
+  "wins": 1032908
+ },
+ "142": {
+  "games": 495913,
+  "low_sample": false,
+  "name": "佐伊",
+  "pick_rate": 0.001655,
+  "rank": 124,
+  "title": "暮光星灵",
+  "win_rate": 0.474743,
+  "wins": 235431
+ },
+ "143": {
+  "games": 1209216,
+  "low_sample": false,
+  "name": "婕拉",
+  "pick_rate": 0.004036,
+  "rank": 60,
+  "title": "荆棘之兴",
+  "win_rate": 0.50394,
+  "wins": 609372
+ },
+ "145": {
+  "games": 4149376,
+  "low_sample": false,
+  "name": "卡莎",
+  "pick_rate": 0.01385,
+  "rank": 113,
+  "title": "虚空之女",
+  "win_rate": 0.481593,
+  "wins": 1998310
+ },
+ "147": {
+  "games": 2095112,
+  "low_sample": false,
+  "name": "萨勒芬妮",
+  "pick_rate": 0.006993,
+  "rank": 43,
+  "title": "星籁歌姬",
+  "win_rate": 0.51592,
+  "wins": 1080910
+ },
+ "15": {
+  "games": 1774648,
+  "low_sample": false,
+  "name": "希维尔",
+  "pick_rate": 0.005924,
+  "rank": 106,
+  "title": "战争女神",
+  "win_rate": 0.483121,
+  "wins": 857370
+ },
+ "150": {
+  "games": 766180,
+  "low_sample": false,
+  "name": "纳尔",
+  "pick_rate": 0.002557,
+  "rank": 127,
+  "title": "迷失之牙",
+  "win_rate": 0.47434,
+  "wins": 363430
+ },
+ "154": {
+  "games": 554762,
+  "low_sample": false,
+  "name": "扎克",
+  "pick_rate": 0.001852,
+  "rank": 149,
+  "title": "生化魔人",
+  "win_rate": 0.465488,
+  "wins": 258235
+ },
+ "157": {
+  "games": 3213508,
+  "low_sample": false,
+  "name": "亚索",
+  "pick_rate": 0.010727,
+  "rank": 1,
+  "title": "疾风剑豪",
+  "win_rate": 0.577249,
+  "wins": 1854993
+ },
+ "16": {
+  "games": 1067804,
+  "low_sample": false,
+  "name": "索拉卡",
+  "pick_rate": 0.003564,
+  "rank": 78,
+  "title": "众星之子",
+  "win_rate": 0.49766,
+  "wins": 531403
+ },
+ "161": {
+  "games": 1651958,
+  "low_sample": false,
+  "name": "维克兹",
+  "pick_rate": 0.005514,
+  "rank": 50,
+  "title": "虚空之眼",
+  "win_rate": 0.508305,
+  "wins": 839698
+ },
+ "163": {
+  "games": 690474,
+  "low_sample": false,
+  "name": "塔莉垭",
+  "pick_rate": 0.002305,
+  "rank": 103,
+  "title": "岩雀",
+  "win_rate": 0.483969,
+  "wins": 334168
+ },
+ "164": {
+  "games": 535667,
+  "low_sample": false,
+  "name": "卡蜜尔",
+  "pick_rate": 0.001788,
+  "rank": 160,
+  "title": "青钢影",
+  "win_rate": 0.458643,
+  "wins": 245680
+ },
+ "166": {
+  "games": 1165822,
+  "low_sample": false,
+  "name": "阿克尚",
+  "pick_rate": 0.003891,
+  "rank": 162,
+  "title": "影哨",
+  "win_rate": 0.458019,
+  "wins": 533969
+ },
+ "17": {
+  "games": 4435393,
+  "low_sample": false,
+  "name": "提莫",
+  "pick_rate": 0.014805,
+  "rank": 16,
+  "title": "迅捷斥候",
+  "win_rate": 0.537721,
+  "wins": 2385004
+ },
+ "18": {
+  "games": 2296900,
+  "low_sample": false,
+  "name": "崔丝塔娜",
+  "pick_rate": 0.007667,
+  "rank": 110,
+  "title": "麦林炮手",
+  "win_rate": 0.482167,
+  "wins": 1107490
+ },
+ "19": {
+  "games": 912193,
+  "low_sample": false,
+  "name": "沃里克",
+  "pick_rate": 0.003045,
+  "rank": 89,
+  "title": "祖安怒兽",
+  "win_rate": 0.492043,
+  "wins": 448838
+ },
+ "2": {
+  "games": 567524,
+  "low_sample": false,
+  "name": "奥拉夫",
+  "pick_rate": 0.001894,
+  "rank": 117,
+  "title": "狂战士",
+  "win_rate": 0.47961,
+  "wins": 272190
+ },
+ "20": {
+  "games": 877220,
+  "low_sample": false,
+  "name": "努努和威朗普",
+  "pick_rate": 0.002928,
+  "rank": 157,
+  "title": "雪原双子",
+  "win_rate": 0.459364,
+  "wins": 402963
+ },
+ "200": {
+  "games": 1271525,
+  "low_sample": false,
+  "name": "卑尔维斯",
+  "pick_rate": 0.004244,
+  "rank": 2,
+  "title": "虚空女皇",
+  "win_rate": 0.568491,
+  "wins": 722850
+ },
+ "201": {
+  "games": 547163,
+  "low_sample": false,
+  "name": "布隆",
+  "pick_rate": 0.001826,
+  "rank": 104,
+  "title": "弗雷尔卓德之心",
+  "win_rate": 0.483721,
+  "wins": 264674
+ },
+ "202": {
+  "games": 3774660,
+  "low_sample": false,
+  "name": "烬",
+  "pick_rate": 0.0126,
+  "rank": 92,
+  "title": "戏命师",
+  "win_rate": 0.490509,
+  "wins": 1851506
+ },
+ "203": {
+  "games": 944185,
+  "low_sample": false,
+  "name": "千珏",
+  "pick_rate": 0.003152,
+  "rank": 123,
+  "title": "永猎双子",
+  "win_rate": 0.475141,
+  "wins": 448621
+ },
+ "21": {
+  "games": 4385269,
+  "low_sample": false,
+  "name": "厄运小姐",
+  "pick_rate": 0.014638,
+  "rank": 58,
+  "title": "赏金猎人",
+  "win_rate": 0.504546,
+  "wins": 2212568
+ },
+ "22": {
+  "games": 4672607,
+  "low_sample": false,
+  "name": "艾希",
+  "pick_rate": 0.015597,
+  "rank": 170,
+  "title": "寒冰射手",
+  "win_rate": 0.443354,
+  "wins": 2071618
+ },
+ "221": {
+  "games": 452581,
+  "low_sample": false,
+  "name": "泽丽",
+  "pick_rate": 0.001511,
+  "rank": 155,
+  "title": "祖安花火",
+  "win_rate": 0.460329,
+  "wins": 208336
+ },
+ "222": {
+  "games": 2952613,
+  "low_sample": false,
+  "name": "金克丝",
+  "pick_rate": 0.009856,
+  "rank": 128,
+  "title": "暴走萝莉",
+  "win_rate": 0.473992,
+  "wins": 1399515
+ },
+ "223": {
+  "games": 4084910,
+  "low_sample": false,
+  "name": "塔姆",
+  "pick_rate": 0.013635,
+  "rank": 10,
+  "title": "河流之王",
+  "win_rate": 0.545444,
+  "wins": 2228089
+ },
+ "23": {
+  "games": 2262225,
+  "low_sample": false,
+  "name": "泰达米尔",
+  "pick_rate": 0.007551,
+  "rank": 42,
+  "title": "蛮族之王",
+  "win_rate": 0.516142,
+  "wins": 1167629
+ },
+ "233": {
+  "games": 522892,
+  "low_sample": false,
+  "name": "贝蕾亚",
+  "pick_rate": 0.001745,
+  "rank": 74,
+  "title": "狂厄蔷薇",
+  "win_rate": 0.498594,
+  "wins": 260711
+ },
+ "234": {
+  "games": 1276240,
+  "low_sample": false,
+  "name": "佛耶戈",
+  "pick_rate": 0.00426,
+  "rank": 24,
+  "title": "破败之王",
+  "win_rate": 0.529231,
+  "wins": 675426
+ },
+ "235": {
+  "games": 2632552,
+  "low_sample": false,
+  "name": "赛娜",
+  "pick_rate": 0.008787,
+  "rank": 142,
+  "title": "涤魂圣枪",
+  "win_rate": 0.468097,
+  "wins": 1232289
+ },
+ "236": {
+  "games": 4104583,
+  "low_sample": false,
+  "name": "卢锡安",
+  "pick_rate": 0.013701,
+  "rank": 39,
+  "title": "圣枪游侠",
+  "win_rate": 0.517492,
+  "wins": 2124089
+ },
+ "238": {
+  "games": 2052712,
+  "low_sample": false,
+  "name": "劫",
+  "pick_rate": 0.006852,
+  "rank": 108,
+  "title": "影流之主",
+  "win_rate": 0.48239,
+  "wins": 990208
+ },
+ "24": {
+  "games": 1645032,
+  "low_sample": false,
+  "name": "贾克斯",
+  "pick_rate": 0.005491,
+  "rank": 63,
+  "title": "武器大师",
+  "win_rate": 0.503322,
+  "wins": 827980
+ },
+ "240": {
+  "games": 358443,
+  "low_sample": false,
+  "name": "克烈",
+  "pick_rate": 0.001196,
+  "rank": 59,
+  "title": "暴怒骑士",
+  "win_rate": 0.503994,
+  "wins": 180653
+ },
+ "245": {
+  "games": 2120499,
+  "low_sample": false,
+  "name": "艾克",
+  "pick_rate": 0.007078,
+  "rank": 19,
+  "title": "时间刺客",
+  "win_rate": 0.534153,
+  "wins": 1132671
+ },
+ "246": {
+  "games": 594345,
+  "low_sample": false,
+  "name": "奇亚娜",
+  "pick_rate": 0.001984,
+  "rank": 168,
+  "title": "元素女皇",
+  "win_rate": 0.445302,
+  "wins": 264663
+ },
+ "25": {
+  "games": 3218601,
+  "low_sample": false,
+  "name": "莫甘娜",
+  "pick_rate": 0.010744,
+  "rank": 12,
+  "title": "堕落天使",
+  "win_rate": 0.540918,
+  "wins": 1740998
+ },
+ "254": {
+  "games": 948157,
+  "low_sample": false,
+  "name": "蔚",
+  "pick_rate": 0.003165,
+  "rank": 112,
+  "title": "皮城执法官",
+  "win_rate": 0.481766,
+  "wins": 456790
+ },
+ "26": {
+  "games": 1533746,
+  "low_sample": false,
+  "name": "基兰",
+  "pick_rate": 0.00512,
+  "rank": 31,
+  "title": "时光守护者",
+  "win_rate": 0.52309,
+  "wins": 802287
+ },
+ "266": {
+  "games": 1763437,
+  "low_sample": false,
+  "name": "亚托克斯",
+  "pick_rate": 0.005886,
+  "rank": 131,
+  "title": "暗裔剑魔",
+  "win_rate": 0.47355,
+  "wins": 835075
+ },
+ "267": {
+  "games": 584008,
+  "low_sample": false,
+  "name": "娜美",
+  "pick_rate": 0.001949,
+  "rank": 90,
+  "title": "唤潮鲛姬",
+  "win_rate": 0.49167,
+  "wins": 287139
+ },
+ "268": {
+  "games": 606829,
+  "low_sample": false,
+  "name": "阿兹尔",
+  "pick_rate": 0.002026,
+  "rank": 130,
+  "title": "沙漠皇帝",
+  "win_rate": 0.473586,
+  "wins": 287386
+ },
+ "27": {
+  "games": 1739695,
+  "low_sample": false,
+  "name": "辛吉德",
+  "pick_rate": 0.005807,
+  "rank": 64,
+  "title": "炼金术士",
+  "win_rate": 0.502743,
+  "wins": 874619
+ },
+ "28": {
+  "games": 234018,
+  "low_sample": false,
+  "name": "伊芙琳",
+  "pick_rate": 0.000781,
+  "rank": 147,
+  "title": "痛苦之拥",
+  "win_rate": 0.465947,
+  "wins": 109040
+ },
+ "29": {
+  "games": 2593214,
+  "low_sample": false,
+  "name": "图奇",
+  "pick_rate": 0.008656,
+  "rank": 114,
+  "title": "瘟疫之源",
+  "win_rate": 0.481297,
+  "wins": 1248106
+ },
+ "3": {
+  "games": 1755232,
+  "low_sample": false,
+  "name": "加里奥",
+  "pick_rate": 0.005859,
+  "rank": 30,
+  "title": "正义巨像",
+  "win_rate": 0.525133,
+  "wins": 921730
+ },
+ "30": {
+  "games": 4106798,
+  "low_sample": false,
+  "name": "卡尔萨斯",
+  "pick_rate": 0.013708,
+  "rank": 164,
+  "title": "死亡颂唱者",
+  "win_rate": 0.454384,
+  "wins": 1866065
+ },
+ "31": {
+  "games": 2878197,
+  "low_sample": false,
+  "name": "科加斯",
+  "pick_rate": 0.009607,
+  "rank": 111,
+  "title": "虚空恐惧",
+  "win_rate": 0.482162,
+  "wins": 1387758
+ },
+ "32": {
+  "games": 1312974,
+  "low_sample": false,
+  "name": "阿木木",
+  "pick_rate": 0.004383,
+  "rank": 94,
+  "title": "殇之木乃伊",
+  "win_rate": 0.490232,
+  "wins": 643662
+ },
+ "33": {
+  "games": 772852,
+  "low_sample": false,
+  "name": "拉莫斯",
+  "pick_rate": 0.00258,
+  "rank": 163,
+  "title": "披甲龙龟",
+  "win_rate": 0.457322,
+  "wins": 353442
+ },
+ "34": {
+  "games": 955597,
+  "low_sample": false,
+  "name": "艾尼维亚",
+  "pick_rate": 0.00319,
+  "rank": 173,
+  "title": "冰晶凤凰",
+  "win_rate": 0.440684,
+  "wins": 421116
+ },
+ "35": {
+  "games": 2739350,
+  "low_sample": false,
+  "name": "萨科",
+  "pick_rate": 0.009144,
+  "rank": 159,
+  "title": "恶魔小丑",
+  "win_rate": 0.459026,
+  "wins": 1257434
+ },
+ "350": {
+  "games": 876979,
+  "low_sample": false,
+  "name": "悠米",
+  "pick_rate": 0.002927,
+  "rank": 22,
+  "title": "魔法猫咪",
+  "win_rate": 0.530358,
+  "wins": 465113
+ },
+ "36": {
+  "games": 3269024,
+  "low_sample": false,
+  "name": "蒙多医生",
+  "pick_rate": 0.010912,
+  "rank": 26,
+  "title": "祖安狂人",
+  "win_rate": 0.526856,
+  "wins": 1722306
+ },
+ "360": {
+  "games": 1254983,
+  "low_sample": false,
+  "name": "莎弥拉",
+  "pick_rate": 0.004189,
+  "rank": 116,
+  "title": "沙漠玫瑰",
+  "win_rate": 0.479889,
+  "wins": 602252
+ },
+ "37": {
+  "games": 1296316,
+  "low_sample": false,
+  "name": "娑娜",
+  "pick_rate": 0.004327,
+  "rank": 18,
+  "title": "琴瑟仙女",
+  "win_rate": 0.534358,
+  "wins": 692697
+ },
+ "38": {
+  "games": 859750,
+  "low_sample": false,
+  "name": "卡萨丁",
+  "pick_rate": 0.00287,
+  "rank": 79,
+  "title": "虚空行者",
+  "win_rate": 0.497542,
+  "wins": 427762
+ },
+ "39": {
+  "games": 914909,
+  "low_sample": false,
+  "name": "艾瑞莉娅",
+  "pick_rate": 0.003054,
+  "rank": 72,
+  "title": "刀锋舞者",
+  "win_rate": 0.499974,
+  "wins": 457431
+ },
+ "4": {
+  "games": 3453891,
+  "low_sample": false,
+  "name": "崔斯特",
+  "pick_rate": 0.011529,
+  "rank": 4,
+  "title": "卡牌大师",
+  "win_rate": 0.560673,
+  "wins": 1936502
+ },
+ "40": {
+  "games": 632761,
+  "low_sample": false,
+  "name": "迦娜",
+  "pick_rate": 0.002112,
+  "rank": 36,
+  "title": "风暴之怒",
+  "win_rate": 0.51936,
+  "wins": 328631
+ },
+ "41": {
+  "games": 2798295,
+  "low_sample": false,
+  "name": "普朗克",
+  "pick_rate": 0.009341,
+  "rank": 146,
+  "title": "海洋之灾",
+  "win_rate": 0.465969,
+  "wins": 1303920
+ },
+ "412": {
+  "games": 2170241,
+  "low_sample": false,
+  "name": "锤石",
+  "pick_rate": 0.007244,
+  "rank": 47,
+  "title": "魂锁典狱长",
+  "win_rate": 0.511511,
+  "wins": 1110102
+ },
+ "42": {
+  "games": 2343526,
+  "low_sample": false,
+  "name": "库奇",
+  "pick_rate": 0.007823,
+  "rank": 35,
+  "title": "英勇投弹手",
+  "win_rate": 0.5196,
+  "wins": 1217696
+ },
+ "420": {
+  "games": 1266900,
+  "low_sample": false,
+  "name": "俄洛伊",
+  "pick_rate": 0.004229,
+  "rank": 100,
+  "title": "海兽祭司",
+  "win_rate": 0.48681,
+  "wins": 616740
+ },
+ "421": {
+  "games": 213121,
+  "low_sample": false,
+  "name": "雷克塞",
+  "pick_rate": 0.000711,
+  "rank": 102,
+  "title": "虚空遁地兽",
+  "win_rate": 0.483974,
+  "wins": 103145
+ },
+ "427": {
+  "games": 282041,
+  "low_sample": false,
+  "name": "艾翁",
+  "pick_rate": 0.000941,
+  "rank": 119,
+  "title": "翠神",
+  "win_rate": 0.478859,
+  "wins": 135058
+ },
+ "429": {
+  "games": 679265,
+  "low_sample": false,
+  "name": "卡莉丝塔",
+  "pick_rate": 0.002267,
+  "rank": 76,
+  "title": "复仇之矛",
+  "win_rate": 0.49801,
+  "wins": 338281
+ },
+ "43": {
+  "games": 1001483,
+  "low_sample": false,
+  "name": "卡尔玛",
+  "pick_rate": 0.003343,
+  "rank": 122,
+  "title": "天启者",
+  "win_rate": 0.476203,
+  "wins": 476909
+ },
+ "432": {
+  "games": 323093,
+  "low_sample": false,
+  "name": "巴德",
+  "pick_rate": 0.001078,
+  "rank": 136,
+  "title": "星界游神",
+  "win_rate": 0.471193,
+  "wins": 152239
+ },
+ "44": {
+  "games": 543090,
+  "low_sample": false,
+  "name": "塔里克",
+  "pick_rate": 0.001813,
+  "rank": 34,
+  "title": "瓦洛兰之盾",
+  "win_rate": 0.519776,
+  "wins": 282285
+ },
+ "45": {
+  "games": 2419777,
+  "low_sample": false,
+  "name": "维迦",
+  "pick_rate": 0.008077,
+  "rank": 65,
+  "title": "邪恶小法师",
+  "win_rate": 0.502349,
+  "wins": 1215572
+ },
+ "48": {
+  "games": 3189353,
+  "low_sample": false,
+  "name": "特朗德尔",
+  "pick_rate": 0.010646,
+  "rank": 56,
+  "title": "巨魔之王",
+  "win_rate": 0.50551,
+  "wins": 1612251
+ },
+ "497": {
+  "games": 282176,
+  "low_sample": false,
+  "name": "洛",
+  "pick_rate": 0.000942,
+  "rank": 129,
+  "title": "幻翎",
+  "win_rate": 0.473942,
+  "wins": 133735
+ },
+ "498": {
+  "games": 1184824,
+  "low_sample": false,
+  "name": "霞",
+  "pick_rate": 0.003955,
+  "rank": 105,
+  "title": "逆羽",
+  "win_rate": 0.483365,
+  "wins": 572703
+ },
+ "5": {
+  "games": 3247941,
+  "low_sample": false,
+  "name": "赵信",
+  "pick_rate": 0.010842,
+  "rank": 6,
+  "title": "德邦总管",
+  "win_rate": 0.553841,
+  "wins": 1798843
+ },
+ "50": {
+  "games": 3060825,
+  "low_sample": false,
+  "name": "斯维因",
+  "pick_rate": 0.010217,
+  "rank": 61,
+  "title": "诺克萨斯统领",
+  "win_rate": 0.503451,
+  "wins": 1540975
+ },
+ "51": {
+  "games": 4300706,
+  "low_sample": false,
+  "name": "凯特琳",
+  "pick_rate": 0.014356,
+  "rank": 83,
+  "title": "皮城女警",
+  "win_rate": 0.496943,
+  "wins": 2137206
+ },
+ "516": {
+  "games": 1509383,
+  "low_sample": false,
+  "name": "奥恩",
+  "pick_rate": 0.005038,
+  "rank": 107,
+  "title": "山隐之焰",
+  "win_rate": 0.48244,
+  "wins": 728186
+ },
+ "517": {
+  "games": 2044322,
+  "low_sample": false,
+  "name": "塞拉斯",
+  "pick_rate": 0.006824,
+  "rank": 91,
+  "title": "解脱者",
+  "win_rate": 0.491338,
+  "wins": 1004453
+ },
+ "518": {
+  "games": 658905,
+  "low_sample": false,
+  "name": "妮蔻",
+  "pick_rate": 0.002199,
+  "rank": 145,
+  "title": "万花通灵",
+  "win_rate": 0.466444,
+  "wins": 307342
+ },
+ "523": {
+  "games": 1021299,
+  "low_sample": false,
+  "name": "厄斐琉斯",
+  "pick_rate": 0.003409,
+  "rank": 87,
+  "title": "残月之肃",
+  "win_rate": 0.493454,
+  "wins": 503964
+ },
+ "526": {
+  "games": 1095082,
+  "low_sample": false,
+  "name": "芮尔",
+  "pick_rate": 0.003655,
+  "rank": 7,
+  "title": "镕铁少女",
+  "win_rate": 0.548013,
+  "wins": 600119
+ },
+ "53": {
+  "games": 2241753,
+  "low_sample": false,
+  "name": "布里茨",
+  "pick_rate": 0.007483,
+  "rank": 150,
+  "title": "蒸汽机器人",
+  "win_rate": 0.465402,
+  "wins": 1043316
+ },
+ "54": {
+  "games": 3284252,
+  "low_sample": false,
+  "name": "墨菲特",
+  "pick_rate": 0.010963,
+  "rank": 101,
+  "title": "熔岩巨兽",
+  "win_rate": 0.484419,
+  "wins": 1590954
+ },
+ "55": {
+  "games": 2198801,
+  "low_sample": false,
+  "name": "卡特琳娜",
+  "pick_rate": 0.00734,
+  "rank": 99,
+  "title": "不祥之刃",
+  "win_rate": 0.48763,
+  "wins": 1072201
+ },
+ "555": {
+  "games": 1574532,
+  "low_sample": false,
+  "name": "派克",
+  "pick_rate": 0.005256,
+  "rank": 152,
+  "title": "血港鬼影",
+  "win_rate": 0.461644,
+  "wins": 726874
+ },
+ "56": {
+  "games": 1361936,
+  "low_sample": false,
+  "name": "魔腾",
+  "pick_rate": 0.004546,
+  "rank": 67,
+  "title": "永恒梦魇",
+  "win_rate": 0.501971,
+  "wins": 683652
+ },
+ "57": {
+  "games": 2377970,
+  "low_sample": false,
+  "name": "茂凯",
+  "pick_rate": 0.007938,
+  "rank": 88,
+  "title": "扭曲树精",
+  "win_rate": 0.49223,
+  "wins": 1170509
+ },
+ "58": {
+  "games": 1147541,
+  "low_sample": false,
+  "name": "雷克顿",
+  "pick_rate": 0.00383,
+  "rank": 153,
+  "title": "荒漠屠夫",
+  "win_rate": 0.461156,
+  "wins": 529195
+ },
+ "59": {
+  "games": 2505479,
+  "low_sample": false,
+  "name": "嘉文四世",
+  "pick_rate": 0.008363,
+  "rank": 151,
+  "title": "德玛西亚皇子",
+  "win_rate": 0.464765,
+  "wins": 1164458
+ },
+ "6": {
+  "games": 1329775,
+  "low_sample": false,
+  "name": "厄加特",
+  "pick_rate": 0.004439,
+  "rank": 148,
+  "title": "无畏战车",
+  "win_rate": 0.465876,
+  "wins": 619510
+ },
+ "60": {
+  "games": 256317,
+  "low_sample": false,
+  "name": "伊莉丝",
+  "pick_rate": 0.000856,
+  "rank": 121,
+  "title": "蜘蛛女皇",
+  "win_rate": 0.476301,
+  "wins": 122084
+ },
+ "61": {
+  "games": 812490,
+  "low_sample": false,
+  "name": "奥莉安娜",
+  "pick_rate": 0.002712,
+  "rank": 109,
+  "title": "发条魔灵",
+  "win_rate": 0.482386,
+  "wins": 391934
+ },
+ "62": {
+  "games": 1763898,
+  "low_sample": false,
+  "name": "孙悟空",
+  "pick_rate": 0.005888,
+  "rank": 75,
+  "title": "齐天大圣",
+  "win_rate": 0.498481,
+  "wins": 879269
+ },
+ "63": {
+  "games": 3532812,
+  "low_sample": false,
+  "name": "布兰德",
+  "pick_rate": 0.011792,
+  "rank": 55,
+  "title": "复仇焰魂",
+  "win_rate": 0.505516,
+  "wins": 1785892
+ },
+ "64": {
+  "games": 1973925,
+  "low_sample": false,
+  "name": "李青",
+  "pick_rate": 0.006589,
+  "rank": 165,
+  "title": "盲僧",
+  "win_rate": 0.45208,
+  "wins": 892372
+ },
+ "67": {
+  "games": 3240023,
+  "low_sample": false,
+  "name": "薇恩",
+  "pick_rate": 0.010815,
+  "rank": 38,
+  "title": "暗夜猎手",
+  "win_rate": 0.517954,
+  "wins": 1678184
+ },
+ "68": {
+  "games": 1823835,
+  "low_sample": false,
+  "name": "兰博",
+  "pick_rate": 0.006088,
+  "rank": 71,
+  "title": "机械公敌",
+  "win_rate": 0.500771,
+  "wins": 913324
+ },
+ "69": {
+  "games": 613923,
+  "low_sample": false,
+  "name": "卡西奥佩娅",
+  "pick_rate": 0.002049,
+  "rank": 154,
+  "title": "魔蛇之拥",
+  "win_rate": 0.460527,
+  "wins": 282728
+ },
+ "7": {
+  "games": 788613,
+  "low_sample": false,
+  "name": "乐芙兰",
+  "pick_rate": 0.002632,
+  "rank": 172,
+  "title": "诡术妖姬",
+  "win_rate": 0.441503,
+  "wins": 348175
+ },
+ "711": {
+  "games": 818281,
+  "low_sample": false,
+  "name": "薇古丝",
+  "pick_rate": 0.002731,
+  "rank": 93,
+  "title": "愁云使者",
+  "win_rate": 0.490468,
+  "wins": 401341
+ },
+ "72": {
+  "games": 507173,
+  "low_sample": false,
+  "name": "斯卡纳",
+  "pick_rate": 0.001693,
+  "rank": 139,
+  "title": "上古领主",
+  "win_rate": 0.470161,
+  "wins": 238453
+ },
+ "74": {
+  "games": 1158992,
+  "low_sample": false,
+  "name": "黑默丁格",
+  "pick_rate": 0.003869,
+  "rank": 41,
+  "title": "大发明家",
+  "win_rate": 0.516236,
+  "wins": 598313
+ },
+ "75": {
+  "games": 1700549,
+  "low_sample": false,
+  "name": "内瑟斯",
+  "pick_rate": 0.005676,
+  "rank": 77,
+  "title": "沙漠死神",
+  "win_rate": 0.49778,
+  "wins": 846499
+ },
+ "76": {
+  "games": 2362166,
+  "low_sample": false,
+  "name": "奈德丽",
+  "pick_rate": 0.007885,
+  "rank": 144,
+  "title": "狂野女猎手",
+  "win_rate": 0.466992,
+  "wins": 1103112
+ },
+ "77": {
+  "games": 1154687,
+  "low_sample": false,
+  "name": "乌迪尔",
+  "pick_rate": 0.003854,
+  "rank": 97,
+  "title": "兽灵行者",
+  "win_rate": 0.488871,
+  "wins": 564493
+ },
+ "777": {
+  "games": 2599898,
+  "low_sample": false,
+  "name": "永恩",
+  "pick_rate": 0.008678,
+  "rank": 17,
+  "title": "封魔剑魂",
+  "win_rate": 0.535728,
+  "wins": 1392838
+ },
+ "78": {
+  "games": 1246991,
+  "low_sample": false,
+  "name": "波比",
+  "pick_rate": 0.004162,
+  "rank": 11,
+  "title": "圣锤之毅",
+  "win_rate": 0.541238,
+  "wins": 674919
+ },
+ "79": {
+  "games": 1122766,
+  "low_sample": false,
+  "name": "古拉加斯",
+  "pick_rate": 0.003748,
+  "rank": 115,
+  "title": "酒桶",
+  "win_rate": 0.481035,
+  "wins": 540090
+ },
+ "799": {
+  "games": 1263459,
+  "low_sample": false,
+  "name": "安蓓萨",
+  "pick_rate": 0.004217,
+  "rank": 21,
+  "title": "铁血狼母",
+  "win_rate": 0.531605,
+  "wins": 671661
+ },
+ "8": {
+  "games": 2278379,
+  "low_sample": false,
+  "name": "弗拉基米尔",
+  "pick_rate": 0.007605,
+  "rank": 132,
+  "title": "猩红收割者",
+  "win_rate": 0.473204,
+  "wins": 1078139
+ },
+ "80": {
+  "games": 1857869,
+  "low_sample": false,
+  "name": "潘森",
+  "pick_rate": 0.006202,
+  "rank": 52,
+  "title": "不屈之枪",
+  "win_rate": 0.506489,
+  "wins": 940990
+ },
+ "800": {
+  "games": 1908214,
+  "low_sample": false,
+  "name": "梅尔",
+  "pick_rate": 0.00637,
+  "rank": 69,
+  "title": "流光镜影",
+  "win_rate": 0.501369,
+  "wins": 956720
+ },
+ "804": {
+  "games": 1469120,
+  "low_sample": false,
+  "name": "芸阿娜",
+  "pick_rate": 0.004904,
+  "rank": 57,
+  "title": "不破之誓",
+  "win_rate": 0.504786,
+  "wins": 741591
+ },
+ "805": {
+  "games": 866743,
+  "low_sample": false,
+  "name": "洛克",
+  "pick_rate": 0.002893,
+  "rank": 158,
+  "title": "灰烬驱魔人",
+  "win_rate": 0.459249,
+  "wins": 398051
+ },
+ "81": {
+  "games": 4087049,
+  "low_sample": false,
+  "name": "伊泽瑞尔",
+  "pick_rate": 0.013642,
+  "rank": 156,
+  "title": "探险家",
+  "win_rate": 0.459454,
+  "wins": 1877809
+ },
+ "82": {
+  "games": 2128156,
+  "low_sample": false,
+  "name": "莫德凯撒",
+  "pick_rate": 0.007104,
+  "rank": 126,
+  "title": "铁铠冥魂",
+  "win_rate": 0.474384,
+  "wins": 1009564
+ },
+ "83": {
+  "games": 261470,
+  "low_sample": false,
+  "name": "约里克",
+  "pick_rate": 0.000873,
+  "rank": 143,
+  "title": "牧魂人",
+  "win_rate": 0.467063,
+  "wins": 122123
+ },
+ "84": {
+  "games": 766207,
+  "low_sample": false,
+  "name": "阿卡丽",
+  "pick_rate": 0.002558,
+  "rank": 171,
+  "title": "离群之刺",
+  "win_rate": 0.442773,
+  "wins": 339256
+ },
+ "85": {
+  "games": 815302,
+  "low_sample": false,
+  "name": "凯南",
+  "pick_rate": 0.002721,
+  "rank": 166,
+  "title": "狂暴之心",
+  "win_rate": 0.446065,
+  "wins": 363678
+ },
+ "86": {
+  "games": 2104234,
+  "low_sample": false,
+  "name": "盖伦",
+  "pick_rate": 0.007024,
+  "rank": 161,
+  "title": "德玛西亚之力",
+  "win_rate": 0.458379,
+  "wins": 964536
+ },
+ "875": {
+  "games": 3294396,
+  "low_sample": false,
+  "name": "瑟提",
+  "pick_rate": 0.010997,
+  "rank": 25,
+  "title": "腕豪",
+  "win_rate": 0.528832,
+  "wins": 1742182
+ },
+ "876": {
+  "games": 2273667,
+  "low_sample": false,
+  "name": "莉莉娅",
+  "pick_rate": 0.007589,
+  "rank": 9,
+  "title": "含羞蓓蕾",
+  "win_rate": 0.545626,
+  "wins": 1240571
+ },
+ "887": {
+  "games": 1502160,
+  "low_sample": false,
+  "name": "格温",
+  "pick_rate": 0.005014,
+  "rank": 8,
+  "title": "灵罗娃娃",
+  "win_rate": 0.546399,
+  "wins": 820778
+ },
+ "888": {
+  "games": 557680,
+  "low_sample": false,
+  "name": "烈娜塔 · 戈拉斯克",
+  "pick_rate": 0.001862,
+  "rank": 68,
+  "title": "炼金男爵",
+  "win_rate": 0.501761,
+  "wins": 279822
+ },
+ "89": {
+  "games": 1885308,
+  "low_sample": false,
+  "name": "蕾欧娜",
+  "pick_rate": 0.006293,
+  "rank": 53,
+  "title": "曙光女神",
+  "win_rate": 0.506065,
+  "wins": 954088
+ },
+ "893": {
+  "games": 1174492,
+  "low_sample": false,
+  "name": "阿萝拉",
+  "pick_rate": 0.00392,
+  "rank": 51,
+  "title": "双界灵兔",
+  "win_rate": 0.507379,
+  "wins": 595912
+ },
+ "895": {
+  "games": 268816,
+  "low_sample": false,
+  "name": "尼菈",
+  "pick_rate": 0.000897,
+  "rank": 32,
+  "title": "不羁之悦",
+  "win_rate": 0.521624,
+  "wins": 140221
+ },
+ "897": {
+  "games": 490183,
+  "low_sample": false,
+  "name": "奎桑提",
+  "pick_rate": 0.001636,
+  "rank": 167,
+  "title": "纳祖芒荣耀",
+  "win_rate": 0.445444,
+  "wins": 218349
+ },
+ "9": {
+  "games": 1177382,
+  "low_sample": false,
+  "name": "费德提克",
+  "pick_rate": 0.00393,
+  "rank": 134,
+  "title": "远古恐惧",
+  "win_rate": 0.472428,
+  "wins": 556228
+ },
+ "90": {
+  "games": 1636696,
+  "low_sample": false,
+  "name": "玛尔扎哈",
+  "pick_rate": 0.005463,
+  "rank": 46,
+  "title": "虚空先知",
+  "win_rate": 0.512487,
+  "wins": 838786
+ },
+ "901": {
+  "games": 3502242,
+  "low_sample": false,
+  "name": "斯莫德",
+  "pick_rate": 0.01169,
+  "rank": 54,
+  "title": "炽炎雏龙",
+  "win_rate": 0.506052,
+  "wins": 1772315
+ },
+ "902": {
+  "games": 518317,
+  "low_sample": false,
+  "name": "米利欧",
+  "pick_rate": 0.00173,
+  "rank": 62,
+  "title": "明烛",
+  "win_rate": 0.50335,
+  "wins": 260895
+ },
+ "904": {
+  "games": 895577,
+  "low_sample": false,
+  "name": "亚恒",
+  "pick_rate": 0.002989,
+  "rank": 23,
+  "title": "不落魔锋",
+  "win_rate": 0.529399,
+  "wins": 474118
+ },
+ "91": {
+  "games": 1280537,
+  "low_sample": false,
+  "name": "泰隆",
+  "pick_rate": 0.004274,
+  "rank": 98,
+  "title": "刀锋之影",
+  "win_rate": 0.487777,
+  "wins": 624617
+ },
+ "910": {
+  "games": 1141686,
+  "low_sample": false,
+  "name": "彗",
+  "pick_rate": 0.003811,
+  "rank": 45,
+  "title": "异画师",
+  "win_rate": 0.514371,
+  "wins": 587250
+ },
+ "92": {
+  "games": 958570,
+  "low_sample": false,
+  "name": "锐雯",
+  "pick_rate": 0.0032,
+  "rank": 137,
+  "title": "放逐之刃",
+  "win_rate": 0.47062,
+  "wins": 451122
+ },
+ "950": {
+  "games": 807466,
+  "low_sample": false,
+  "name": "纳亚菲利",
+  "pick_rate": 0.002695,
+  "rank": 169,
+  "title": "百裂冥犬",
+  "win_rate": 0.443975,
+  "wins": 358495
+ },
+ "96": {
+  "games": 1325293,
+  "low_sample": false,
+  "name": "克格莫",
+  "pick_rate": 0.004424,
+  "rank": 96,
+  "title": "深渊巨口",
+  "win_rate": 0.489551,
+  "wins": 648798
+ },
+ "98": {
+  "games": 1530948,
+  "low_sample": false,
+  "name": "慎",
+  "pick_rate": 0.00511,
+  "rank": 28,
+  "title": "暮光之眼",
+  "win_rate": 0.526251,
+  "wins": 805663
+ },
+ "99": {
+  "games": 2120952,
+  "low_sample": false,
+  "name": "拉克丝",
+  "pick_rate": 0.00708,
+  "rank": 84,
+  "title": "光辉女郎",
+  "win_rate": 0.49691,
+  "wins": 1053923
+ }
+}
